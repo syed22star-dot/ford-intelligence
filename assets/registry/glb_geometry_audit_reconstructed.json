@@ -1,0 +1,227 @@
+{
+  "directory": "frontend\\public\\assets\\vehicles",
+  "count": 5,
+  "models": [
+    {
+      "file": "ford-escort.glb",
+      "bytes": 100304,
+      "mesh_count": 10,
+      "vertices": 11487,
+      "polygons": 14112,
+      "estimated_tris": 14112,
+      "bbox_m": {
+        "x": 2.062,
+        "y": 4.334,
+        "z": 1.424
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 19,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-escort_blender.png",
+      "multi_angle_renders": null
+    },
+    {
+      "file": "ford-fiesta.glb",
+      "bytes": 104972,
+      "mesh_count": 10,
+      "vertices": 12091,
+      "polygons": 14476,
+      "estimated_tris": 14476,
+      "bbox_m": {
+        "x": 2.106,
+        "y": 4.238,
+        "z": 1.504
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 20,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-fiesta_blender.png",
+      "multi_angle_renders": null
+    },
+    {
+      "file": "ford-kuga.glb",
+      "bytes": 108584,
+      "mesh_count": 10,
+      "vertices": 12359,
+      "polygons": 14572,
+      "estimated_tris": 14572,
+      "bbox_m": {
+        "x": 2.21,
+        "y": 4.722,
+        "z": 1.749
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 21,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Trim_Silver_Skid",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-kuga_blender.png",
+      "multi_angle_renders": null
+    },
+    {
+      "file": "ford-ranger.glb",
+      "bytes": 108164,
+      "mesh_count": 10,
+      "vertices": 12535,
+      "polygons": 14660,
+      "estimated_tris": 14660,
+      "bbox_m": {
+        "x": 2.219,
+        "y": 5.515,
+        "z": 1.875
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 21,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Trim_Silver_Skid",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-ranger_blender.png",
+      "multi_angle_renders": null
+    },
+    {
+      "file": "ford-transit-tourneo.glb",
+      "bytes": 104328,
+      "mesh_count": 10,
+      "vertices": 12269,
+      "polygons": 14404,
+      "estimated_tris": 14404,
+      "bbox_m": {
+        "x": 2.426,
+        "y": 5.687,
+        "z": 2.533
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 20,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-transit-tourneo_blender.png",
+      "multi_angle_renders": null
+    }
+  ]
+}

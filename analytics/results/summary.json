@@ -1,0 +1,117 @@
+{
+  "source_sha256": "373ddb513a9a955ae0d13a9c7e75e18857210fba1481464c73e104d084ea3d82",
+  "overall": {
+    "raw": 17966,
+    "clean": 17811,
+    "duplicates": 154,
+    "invalid_year": 1,
+    "models": 23,
+    "median_price": 11289.0,
+    "mean_price": 12269.880523272135,
+    "price_p25": 8999.0,
+    "price_p75": 15295.0,
+    "price_min": 495,
+    "price_max": 54995,
+    "median_mpg": 58.9,
+    "median_mileage": 18274.0,
+    "zero_engine": 51,
+    "model_year_min": 1996,
+    "model_year_max": 2020,
+    "top3_share": 0.7451574869462692,
+    "raw_mileage_correlation": -0.530432878556601,
+    "raw_year_correlation": 0.6452359811777705
+  },
+  "benchmark": {
+    "min_n": 30,
+    "train_n": 14248,
+    "test_n": 3563,
+    "eligible_cohorts": 101,
+    "all_cohorts": 1458,
+    "covered_n": 2078,
+    "coverage": 0.5832163906820096,
+    "classification": {
+      "Insufficient comparables": 1485,
+      "Within cohort IQR": 1020,
+      "Below cohort Q1": 535,
+      "Above cohort Q3": 523
+    },
+    "cohort": {
+      "n": 2078,
+      "mae": 856.6787776708373,
+      "rmse": 1153.9617937101025,
+      "bias": -19.309672762271415
+    },
+    "ml_same_subset": {
+      "n": 2078,
+      "mae": 763.039118478844,
+      "rmse": 1043.3347265780578,
+      "bias": 19.871427347388924
+    },
+    "linear_same_subset": {
+      "n": 2078,
+      "mae": 1197.7641343925302,
+      "rmse": 1526.9708850721627,
+      "bias": 45.8386472312377
+    },
+    "ml_all": {
+      "n": 3563,
+      "mae": 817.8195482540326,
+      "rmse": 1145.1703086171408,
+      "bias": 15.505655266108237
+    }
+  },
+  "within_spec_mileage": {
+    "n": 15083,
+    "groups": 145,
+    "pct_per_10k": -5.46138973268876,
+    "ci95_pct": [
+      -5.6701121247657875,
+      -5.252205503563734
+    ],
+    "p": 0.0,
+    "within_r2": 0.34456018587781956
+  },
+  "matched_mileage": [
+    {
+      "from_band": "0\u20139,999",
+      "to_band": "10\u201319,999",
+      "cohorts": 22,
+      "median_pct": -5.244876028297435,
+      "negative_share": 1.0,
+      "p25": -7.234300010211376,
+      "p75": -3.9104505124003044
+    },
+    {
+      "from_band": "10\u201319,999",
+      "to_band": "20\u201339,999",
+      "cohorts": 32,
+      "median_pct": -5.999793397193215,
+      "negative_share": 1.0,
+      "p25": -6.8794915011601345,
+      "p75": -5.052525043143824
+    },
+    {
+      "from_band": "20\u201339,999",
+      "to_band": "40\u201379,999",
+      "cohorts": 17,
+      "median_pct": -10.526315789473683,
+      "negative_share": 1.0,
+      "p25": -12.403003754693366,
+      "p75": -9.081400636653026
+    }
+  ],
+  "matched_year": {
+    "cohorts": 92,
+    "median_pct": 10.041120915082379,
+    "positive_share": 0.9891304347826086,
+    "p25": 6.577959318799409,
+    "p75": 14.009101514823108
+  },
+  "notes": [
+    "Historical asking prices, not transactions.",
+    "Same historical test split already used; no external validation.",
+    "Cohort thresholds selected as operational policy, not optimized.",
+    "Matched cohort medians are equal-weighted; cohorts may overlap across comparisons.",
+    "Within-spec association is descriptive, not causal; unmeasured condition and trim remain."
+  ]
+}

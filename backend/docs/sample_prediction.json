@@ -1,0 +1,30 @@
+{
+  "request": {
+    "model": "Fiesta",
+    "year": 2018,
+    "transmission": "Manual",
+    "mileage": 20000,
+    "fuelType": "Petrol",
+    "tax": 145,
+    "mpg": 55.4,
+    "engineSize": 1.0
+  },
+  "response": {
+    "predicted_price": 12445.82,
+    "heuristic_band": {
+      "lower": 10707.27,
+      "upper": 14184.38
+    },
+    "peer_segment": {
+      "listings": 1667,
+      "median_price": 10990.0,
+      "price_p25": 10100.0,
+      "price_p75": 11973.5
+    },
+    "selected_model": "hist_gradient_boosting",
+    "warnings": [
+      "Historical model, not a current-market quote.",
+      "Error band is a global heuristic, not an individual calibrated prediction interval."
+    ]
+  }
+}

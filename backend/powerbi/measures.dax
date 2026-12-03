@@ -1,0 +1,21 @@
+// Create EACH measure separately in Power BI Desktop. Use integer format for counts,
+// decimal with thousands separators for price/mileage and percentage for share/gap.
+Listing Count = COUNTROWS(Listings)
+Median Asking Price = MEDIAN(Listings[price])
+Mean Asking Price = AVERAGE(Listings[price])
+Median Mileage = MEDIAN(Listings[mileage])
+Model Count = DISTINCTCOUNT(Listings[model])
+Price P25 = PERCENTILE.INC(Listings[price], 0.25)
+Price P75 = PERCENTILE.INC(Listings[price], 0.75)
+Price IQR = [Price P75] - [Price P25]
+Minimum Asking Price = MIN(Listings[price])
+Maximum Asking Price = MAX(Listings[price])
+Dataset Listing Count = CALCULATE([Listing Count], REMOVEFILTERS(Listings), REMOVEFILTERS(DimModel), REMOVEFILTERS(DimFuel), REMOVEFILTERS(DimTransmission), REMOVEFILTERS(DimYear))
+Share of Entire Dataset = DIVIDE([Listing Count], [Dataset Listing Count])
+Share within Selected Models = DIVIDE([Listing Count], CALCULATE([Listing Count], ALLSELECTED(DimModel[model])))
+Zero Engine Listings = SUM(Listings[Zero Engine Flag])
+Small Sample Flag = IF([Listing Count] < 30, "Small sample", "30+ listings")
+Previous Model Year Median = VAR Y = SELECTEDVALUE(DimYear[year]) RETURN IF(NOT ISBLANK(Y), CALCULATE([Median Asking Price], REMOVEFILTERS(DimYear), DimYear[year] = Y - 1))
+Previous Model Year Count = VAR Y = SELECTEDVALUE(DimYear[year]) RETURN IF(NOT ISBLANK(Y), CALCULATE([Listing Count], REMOVEFILTERS(DimYear), DimYear[year] = Y - 1))
+Adjacent Model Year Price Gap = IF([Listing Count]>=30 && [Previous Model Year Count]>=30, DIVIDE([Median Asking Price] - [Previous Model Year Median], [Previous Model Year Median]))
+Selected Model Title = IF(HASONEVALUE(DimModel[model]), SELECTEDVALUE(DimModel[model]) & " | Listing intelligence", "Ford | Listing intelligence")

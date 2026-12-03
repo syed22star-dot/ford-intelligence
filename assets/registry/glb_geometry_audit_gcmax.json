@@ -1,0 +1,65 @@
+{
+  "directory": "frontend\\public\\assets\\vehicles",
+  "count": 1,
+  "models": [
+    {
+      "file": "ford-grand-c-max.glb",
+      "bytes": 214436,
+      "mesh_count": 9,
+      "vertices": 26051,
+      "polygons": 32288,
+      "estimated_tris": 32288,
+      "bbox_m": {
+        "x": 2.038,
+        "y": 4.52,
+        "z": 1.662
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 34,
+      "materials": [
+        "CMAX_Interior_Charcoal",
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Matte_Plastic",
+        "Light_Headlight_LED.001",
+        "Light_Taillight_Brake.001",
+        "Material.001",
+        "Material.002",
+        "Material.003",
+        "Material.004",
+        "Material.005",
+        "Material.006",
+        "Material.008",
+        "Material.009",
+        "Material.011",
+        "Material.012",
+        "Material.013",
+        "Material.014",
+        "Material.015",
+        "Material.016",
+        "Material.017",
+        "Material.018",
+        "Material.019",
+        "Material.020",
+        "Material.022"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-grand-c-max_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-grand-c-max_front.png",
+        "rear": "assets/inspection/reconstructed/ford-grand-c-max_rear.png",
+        "side": "assets/inspection/reconstructed/ford-grand-c-max_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-grand-c-max_overhead.png"
+      }
+    }
+  ]
+}

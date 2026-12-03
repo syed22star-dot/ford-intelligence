@@ -1,0 +1,12 @@
+{
+  "raw_rows": 17966,
+  "exact_duplicates_removed": 154,
+  "invalid_year_rows_removed": 1,
+  "clean_rows": 17811,
+  "missing_cells": 0,
+  "zero_engine_size_retained": 51,
+  "raw_model_labels": 24,
+  "display_model_labels": 23,
+  "source_sha256": "373ddb513a9a955ae0d13a9c7e75e18857210fba1481464c73e104d084ea3d82",
+  "year_cutoff": 2026
+}

@@ -1,0 +1,1021 @@
+{
+  "ford-mustang": {
+    "meshes": 10,
+    "polygons": 247188,
+    "draw_calls_est": 48,
+    "dims_m": [
+      2.272,
+      4.78,
+      1.395
+    ],
+    "ground_z": 0.0,
+    "optimized_bytes": 3068548,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.8863,
+          -1.3481,
+          0.36
+        ],
+        "radius_m": 0.36
+      },
+      "FR": {
+        "center": [
+          0.8863,
+          -1.3481,
+          0.36
+        ],
+        "radius_m": 0.36
+      },
+      "RL": {
+        "center": [
+          -0.8863,
+          1.3754,
+          0.36
+        ],
+        "radius_m": 0.36
+      },
+      "RR": {
+        "center": [
+          0.8863,
+          1.3754,
+          0.36
+        ],
+        "radius_m": 0.36
+      }
+    },
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "steering": true,
+    "front_steer": true
+  },
+  "ford-focus": {
+    "meshes": 7,
+    "polygons": 89011,
+    "draw_calls_est": 92,
+    "dims_m": [
+      1.98,
+      4.36,
+      1.508
+    ],
+    "ground_z": 0.0,
+    "optimized_bytes": 1482464,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.7954,
+          -1.2851,
+          0.3313
+        ],
+        "radius_m": 0.3313
+      },
+      "FR": {
+        "center": [
+          0.7437,
+          -1.2851,
+          0.3313
+        ],
+        "radius_m": 0.3313
+      },
+      "RL": {
+        "center": [
+          -0.7954,
+          1.3677,
+          0.3313
+        ],
+        "radius_m": 0.3313
+      },
+      "RR": {
+        "center": [
+          0.7437,
+          1.3677,
+          0.3313
+        ],
+        "radius_m": 0.3313
+      }
+    },
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "steering": false
+  },
+  "ford-c-max": {
+    "meshes": 7,
+    "polygons": 27672,
+    "draw_calls_est": 47,
+    "dims_m": [
+      2.038,
+      4.38,
+      1.606
+    ],
+    "ground_z": 0.0,
+    "optimized_bytes": 204380,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.7729,
+          -1.2691,
+          0.3226
+        ],
+        "radius_m": 0.3226
+      },
+      "FR": {
+        "center": [
+          0.7729,
+          -1.2691,
+          0.3226
+        ],
+        "radius_m": 0.3226
+      },
+      "RL": {
+        "center": [
+          -0.7729,
+          1.3926,
+          0.3226
+        ],
+        "radius_m": 0.3226
+      },
+      "RR": {
+        "center": [
+          0.7729,
+          1.3926,
+          0.3226
+        ],
+        "radius_m": 0.3226
+      }
+    },
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "steering": false,
+    "front_steer": true
+  },
+  "ford-galaxy": {
+    "meshes": 2,
+    "polygons": 36488,
+    "draw_calls_est": 2,
+    "dims_m": [
+      2.012,
+      4.82,
+      1.763
+    ],
+    "ground_z": 0.0,
+    "optimized_bytes": 319976,
+    "wheels": {},
+    "lights": [],
+    "steering": false
+  },
+  "ford-edge": {
+    "meshes": 4,
+    "polygons": 63870,
+    "draw_calls_est": 4,
+    "dims_m": [
+      2.153,
+      4.819,
+      1.753
+    ],
+    "ground_z": 0.0,
+    "optimized_bytes": 567112,
+    "wheels": {},
+    "lights": [],
+    "steering": false
+  },
+  "ford-ecosport": {
+    "meshes": 7,
+    "polygons": 214380,
+    "draw_calls_est": 28,
+    "dims_m": [
+      1.734,
+      4.075,
+      1.607
+    ],
+    "ground_z": 0.0,
+    "optimized_bytes": 1383692,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.6418,
+          -1.3383,
+          0.3259
+        ],
+        "radius_m": 0.3257
+      },
+      "FR": {
+        "center": [
+          0.652,
+          -1.3303,
+          0.3257
+        ],
+        "radius_m": 0.3257
+      },
+      "RL": {
+        "center": [
+          -0.6611,
+          1.0512,
+          0.3259
+        ],
+        "radius_m": 0.3257
+      },
+      "RR": {
+        "center": [
+          0.6327,
+          1.0591,
+          0.3257
+        ],
+        "radius_m": 0.3257
+      }
+    },
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "steering": false,
+    "front_steer": true
+  },
+  "ford-fiesta": {
+    "slug": "ford-fiesta",
+    "polygons": 14800,
+    "draw_calls_est": 24,
+    "ground_offset_z_m": 0.0,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.768,
+          -1.205,
+          0.312
+        ],
+        "radius_m": 0.312
+      },
+      "FR": {
+        "center": [
+          0.768,
+          -1.205,
+          0.312
+        ],
+        "radius_m": 0.312
+      },
+      "RL": {
+        "center": [
+          -0.768,
+          1.288,
+          0.312
+        ],
+        "radius_m": 0.312
+      },
+      "RR": {
+        "center": [
+          0.768,
+          1.288,
+          0.312
+        ],
+        "radius_m": 0.312
+      }
+    },
+    "steering": true,
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "paintable": true
+  },
+  "ford-kuga": {
+    "slug": "ford-kuga",
+    "polygons": 14896,
+    "draw_calls_est": 24,
+    "ground_offset_z_m": 0.0,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.818,
+          -1.352,
+          0.352
+        ],
+        "radius_m": 0.352
+      },
+      "FR": {
+        "center": [
+          0.818,
+          -1.352,
+          0.352
+        ],
+        "radius_m": 0.352
+      },
+      "RL": {
+        "center": [
+          -0.818,
+          1.338,
+          0.352
+        ],
+        "radius_m": 0.352
+      },
+      "RR": {
+        "center": [
+          0.818,
+          1.338,
+          0.352
+        ],
+        "radius_m": 0.352
+      }
+    },
+    "steering": true,
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "paintable": true
+  },
+  "ford-grand-c-max": {
+    "slug": "ford-grand-c-max",
+    "polygons": 33168,
+    "draw_calls_est": 50,
+    "ground_offset_z_m": 0.0,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.7729,
+          -1.2691,
+          0.3226
+        ],
+        "radius_m": 0.3226
+      },
+      "FR": {
+        "center": [
+          0.7729,
+          -1.2691,
+          0.3226
+        ],
+        "radius_m": 0.3226
+      },
+      "RL": {
+        "center": [
+          -0.7729,
+          1.5326,
+          0.3226
+        ],
+        "radius_m": 0.3226
+      },
+      "RR": {
+        "center": [
+          0.7729,
+          1.5326,
+          0.3226
+        ],
+        "radius_m": 0.3226
+      }
+    },
+    "steering": false,
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "paintable": true
+  },
+  "ford-ka-plus": {
+    "slug": "ford-ka-plus",
+    "polygons": 14680,
+    "draw_calls_est": 24,
+    "ground_offset_z_m": 0.0,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.752,
+          -1.1945,
+          0.298
+        ],
+        "radius_m": 0.298
+      },
+      "FR": {
+        "center": [
+          0.752,
+          -1.1945,
+          0.298
+        ],
+        "radius_m": 0.298
+      },
+      "RL": {
+        "center": [
+          -0.752,
+          1.2945,
+          0.298
+        ],
+        "radius_m": 0.298
+      },
+      "RR": {
+        "center": [
+          0.752,
+          1.2945,
+          0.298
+        ],
+        "radius_m": 0.298
+      }
+    },
+    "steering": true,
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "paintable": true
+  },
+  "ford-mondeo": {
+    "slug": "ford-mondeo",
+    "polygons": 14788,
+    "draw_calls_est": 24,
+    "ground_offset_z_m": 0.0,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.822,
+          -1.4505,
+          0.335
+        ],
+        "radius_m": 0.335
+      },
+      "FR": {
+        "center": [
+          0.822,
+          -1.4505,
+          0.335
+        ],
+        "radius_m": 0.335
+      },
+      "RL": {
+        "center": [
+          -0.822,
+          1.3995,
+          0.335
+        ],
+        "radius_m": 0.335
+      },
+      "RR": {
+        "center": [
+          0.822,
+          1.3995,
+          0.335
+        ],
+        "radius_m": 0.335
+      }
+    },
+    "steering": true,
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "paintable": true
+  },
+  "ford-ka": {
+    "slug": "ford-ka",
+    "polygons": 14452,
+    "draw_calls_est": 24,
+    "ground_offset_z_m": 0.0,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.735,
+          -1.09,
+          0.29
+        ],
+        "radius_m": 0.29
+      },
+      "FR": {
+        "center": [
+          0.735,
+          -1.09,
+          0.29
+        ],
+        "radius_m": 0.29
+      },
+      "RL": {
+        "center": [
+          -0.735,
+          1.21,
+          0.29
+        ],
+        "radius_m": 0.29
+      },
+      "RR": {
+        "center": [
+          0.735,
+          1.21,
+          0.29
+        ],
+        "radius_m": 0.29
+      }
+    },
+    "steering": true,
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "paintable": true
+  },
+  "ford-puma": {
+    "slug": "ford-puma",
+    "polygons": 14560,
+    "draw_calls_est": 24,
+    "ground_offset_z_m": 0.0,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.804,
+          -1.253,
+          0.336
+        ],
+        "radius_m": 0.336
+      },
+      "FR": {
+        "center": [
+          0.804,
+          -1.253,
+          0.336
+        ],
+        "radius_m": 0.336
+      },
+      "RL": {
+        "center": [
+          -0.804,
+          1.335,
+          0.336
+        ],
+        "radius_m": 0.336
+      },
+      "RR": {
+        "center": [
+          0.804,
+          1.335,
+          0.336
+        ],
+        "radius_m": 0.336
+      }
+    },
+    "steering": true,
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "paintable": true
+  },
+  "ford-fusion": {
+    "slug": "ford-fusion",
+    "polygons": 14680,
+    "draw_calls_est": 24,
+    "ground_offset_z_m": 0.0,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.762,
+          -1.199,
+          0.305
+        ],
+        "radius_m": 0.305
+      },
+      "FR": {
+        "center": [
+          0.762,
+          -1.199,
+          0.305
+        ],
+        "radius_m": 0.305
+      },
+      "RL": {
+        "center": [
+          -0.762,
+          1.287,
+          0.305
+        ],
+        "radius_m": 0.305
+      },
+      "RR": {
+        "center": [
+          0.762,
+          1.287,
+          0.305
+        ],
+        "radius_m": 0.305
+      }
+    },
+    "steering": true,
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "paintable": true
+  },
+  "ford-escort": {
+    "slug": "ford-escort",
+    "polygons": 14436,
+    "draw_calls_est": 24,
+    "ground_offset_z_m": 0.0,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.748,
+          -1.238,
+          0.295
+        ],
+        "radius_m": 0.295
+      },
+      "FR": {
+        "center": [
+          0.748,
+          -1.238,
+          0.295
+        ],
+        "radius_m": 0.295
+      },
+      "RL": {
+        "center": [
+          -0.748,
+          1.287,
+          0.295
+        ],
+        "radius_m": 0.295
+      },
+      "RR": {
+        "center": [
+          0.748,
+          1.287,
+          0.295
+        ],
+        "radius_m": 0.295
+      }
+    },
+    "steering": true,
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "paintable": true
+  },
+  "ford-b-max": {
+    "slug": "ford-b-max",
+    "polygons": 14716,
+    "draw_calls_est": 24,
+    "ground_offset_z_m": 0.0,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.775,
+          -1.2235,
+          0.312
+        ],
+        "radius_m": 0.312
+      },
+      "FR": {
+        "center": [
+          0.775,
+          -1.2235,
+          0.312
+        ],
+        "radius_m": 0.312
+      },
+      "RL": {
+        "center": [
+          -0.775,
+          1.2655,
+          0.312
+        ],
+        "radius_m": 0.312
+      },
+      "RR": {
+        "center": [
+          0.775,
+          1.2655,
+          0.312
+        ],
+        "radius_m": 0.312
+      }
+    },
+    "steering": true,
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "paintable": true
+  },
+  "ford-s-max": {
+    "slug": "ford-s-max",
+    "polygons": 14992,
+    "draw_calls_est": 24,
+    "ground_offset_z_m": 0.0,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.855,
+          -1.433,
+          0.342
+        ],
+        "radius_m": 0.342
+      },
+      "FR": {
+        "center": [
+          0.855,
+          -1.433,
+          0.342
+        ],
+        "radius_m": 0.342
+      },
+      "RL": {
+        "center": [
+          -0.855,
+          1.416,
+          0.342
+        ],
+        "radius_m": 0.342
+      },
+      "RR": {
+        "center": [
+          0.855,
+          1.416,
+          0.342
+        ],
+        "radius_m": 0.342
+      }
+    },
+    "steering": true,
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "paintable": true
+  },
+  "ford-tourneo-custom": {
+    "slug": "ford-tourneo-custom",
+    "polygons": 15112,
+    "draw_calls_est": 24,
+    "ground_offset_z_m": 0.0,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.875,
+          -1.476,
+          0.355
+        ],
+        "radius_m": 0.355
+      },
+      "FR": {
+        "center": [
+          0.875,
+          -1.476,
+          0.355
+        ],
+        "radius_m": 0.355
+      },
+      "RL": {
+        "center": [
+          -0.875,
+          1.457,
+          0.355
+        ],
+        "radius_m": 0.355
+      },
+      "RR": {
+        "center": [
+          0.875,
+          1.457,
+          0.355
+        ],
+        "radius_m": 0.355
+      }
+    },
+    "steering": true,
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "paintable": true
+  },
+  "ford-tourneo-connect": {
+    "slug": "ford-tourneo-connect",
+    "polygons": 14920,
+    "draw_calls_est": 24,
+    "ground_offset_z_m": 0.0,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.815,
+          -1.314,
+          0.33
+        ],
+        "radius_m": 0.33
+      },
+      "FR": {
+        "center": [
+          0.815,
+          -1.314,
+          0.33
+        ],
+        "radius_m": 0.33
+      },
+      "RL": {
+        "center": [
+          -0.815,
+          1.348,
+          0.33
+        ],
+        "radius_m": 0.33
+      },
+      "RR": {
+        "center": [
+          0.815,
+          1.348,
+          0.33
+        ],
+        "radius_m": 0.33
+      }
+    },
+    "steering": true,
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "paintable": true
+  },
+  "ford-grand-tourneo-connect": {
+    "slug": "ford-grand-tourneo-connect",
+    "polygons": 15016,
+    "draw_calls_est": 24,
+    "ground_offset_z_m": 0.0,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.815,
+          -1.514,
+          0.33
+        ],
+        "radius_m": 0.33
+      },
+      "FR": {
+        "center": [
+          0.815,
+          -1.514,
+          0.33
+        ],
+        "radius_m": 0.33
+      },
+      "RL": {
+        "center": [
+          -0.815,
+          1.548,
+          0.33
+        ],
+        "radius_m": 0.33
+      },
+      "RR": {
+        "center": [
+          0.815,
+          1.548,
+          0.33
+        ],
+        "radius_m": 0.33
+      }
+    },
+    "steering": true,
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "paintable": true
+  },
+  "ford-transit-tourneo": {
+    "slug": "ford-transit-tourneo",
+    "polygons": 14728,
+    "draw_calls_est": 24,
+    "ground_offset_z_m": 0.0,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.91,
+          -1.7455,
+          0.375
+        ],
+        "radius_m": 0.375
+      },
+      "FR": {
+        "center": [
+          0.91,
+          -1.7455,
+          0.375
+        ],
+        "radius_m": 0.375
+      },
+      "RL": {
+        "center": [
+          -0.91,
+          1.5545,
+          0.375
+        ],
+        "radius_m": 0.375
+      },
+      "RR": {
+        "center": [
+          0.91,
+          1.5545,
+          0.375
+        ],
+        "radius_m": 0.375
+      }
+    },
+    "steering": true,
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "paintable": true
+  },
+  "ford-streetka": {
+    "slug": "ford-streetka",
+    "polygons": 13968,
+    "draw_calls_est": 24,
+    "ground_offset_z_m": 0.0,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.745,
+          -1.135,
+          0.298
+        ],
+        "radius_m": 0.298
+      },
+      "FR": {
+        "center": [
+          0.745,
+          -1.135,
+          0.298
+        ],
+        "radius_m": 0.298
+      },
+      "RL": {
+        "center": [
+          -0.745,
+          1.225,
+          0.298
+        ],
+        "radius_m": 0.298
+      },
+      "RR": {
+        "center": [
+          0.745,
+          1.225,
+          0.298
+        ],
+        "radius_m": 0.298
+      }
+    },
+    "steering": true,
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "paintable": true
+  },
+  "ford-ranger": {
+    "slug": "ford-ranger",
+    "polygons": 14984,
+    "draw_calls_est": 24,
+    "ground_offset_z_m": 0.0,
+    "wheels": {
+      "FL": {
+        "center": [
+          -0.825,
+          -1.7845,
+          0.388
+        ],
+        "radius_m": 0.388
+      },
+      "FR": {
+        "center": [
+          0.825,
+          -1.7845,
+          0.388
+        ],
+        "radius_m": 0.388
+      },
+      "RL": {
+        "center": [
+          -0.825,
+          1.4355,
+          0.388
+        ],
+        "radius_m": 0.388
+      },
+      "RR": {
+        "center": [
+          0.825,
+          1.4355,
+          0.388
+        ],
+        "radius_m": 0.388
+      }
+    },
+    "steering": true,
+    "lights": [
+      "Light_Headlights",
+      "Light_Taillights"
+    ],
+    "paintable": true
+  }
+}

@@ -1,0 +1,29 @@
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_encoders.py:261: UserWarning: Found unknown categories in columns [0] during transform. These unknown categories will be encoded as all zeros
+  warnings.warn(msg, UserWarning)
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_encoders.py:261: UserWarning: Found unknown categories in columns [0, 2] during transform. These unknown categories will be encoded as all zeros
+  warnings.warn(msg, UserWarning)
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_encoders.py:261: UserWarning: Found unknown categories in columns [0] during transform. These unknown categories will be encoded as all zeros
+  warnings.warn(msg, UserWarning)
+{'model': 'linear_onehot', 'cv_r2': 0.8440885554083645, 'cv_r2_sd': 0.01014215622488902, 'cv_mae': 1366.8151876438824, 'cv_rmse': 1861.9108481781193}
+{'model': 'linear_ordinal', 'cv_r2': 0.7378347292749396, 'cv_r2_sd': 0.006674811330765633, 'cv_mae': 1742.6253098978173, 'cv_rmse': 2416.240775365905}
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_encoders.py:261: UserWarning: Found unknown categories in columns [0] during transform. These unknown categories will be encoded as all zeros
+  warnings.warn(msg, UserWarning)
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_encoders.py:261: UserWarning: Found unknown categories in columns [0, 2] during transform. These unknown categories will be encoded as all zeros
+  warnings.warn(msg, UserWarning)
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_encoders.py:261: UserWarning: Found unknown categories in columns [0] during transform. These unknown categories will be encoded as all zeros
+  warnings.warn(msg, UserWarning)
+{'model': 'ridge_onehot', 'cv_r2': 0.8440120561637217, 'cv_r2_sd': 0.009870922111649433, 'cv_mae': 1366.8354562119189, 'cv_rmse': 1862.4262558047674}
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_encoders.py:261: UserWarning: Found unknown categories in columns [0] during transform. These unknown categories will be encoded as all zeros
+  warnings.warn(msg, UserWarning)
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_encoders.py:261: UserWarning: Found unknown categories in columns [0, 2] during transform. These unknown categories will be encoded as all zeros
+  warnings.warn(msg, UserWarning)
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_encoders.py:261: UserWarning: Found unknown categories in columns [0] during transform. These unknown categories will be encoded as all zeros
+  warnings.warn(msg, UserWarning)
+{'model': 'hist_gradient_boosting', 'cv_r2': 0.9342575633018606, 'cv_r2_sd': 0.003794461283335177, 'cv_mae': 824.5325300791259, 'cv_rmse': 1209.5596064876768}
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_encoders.py:261: UserWarning: Found unknown categories in columns [0] during transform. These unknown categories will be encoded as all zeros
+  warnings.warn(msg, UserWarning)
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_encoders.py:261: UserWarning: Found unknown categories in columns [0, 2] during transform. These unknown categories will be encoded as all zeros
+  warnings.warn(msg, UserWarning)
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_encoders.py:261: UserWarning: Found unknown categories in columns [0] during transform. These unknown categories will be encoded as all zeros
+  warnings.warn(msg, UserWarning)
+Selected: hist_gradient_boosting {'linear_onehot': {'r2': 0.8576924949170016, 'mae': 1351.2944341503523, 'rmse': 1808.6877185110675, 'median_ae': 1084.4806978553606, 'bias_pred_minus_actual': -20.21052700276579, 'encoded_features': 34, 'adjusted_r2': 0.856321050707018}, 'linear_ordinal': {'r2': 0.7549338742423937, 'mae': 1740.3257569141856, 'rmse': 2373.5114427192916, 'median_ae': 1321.5888742960706, 'bias_pred_minus_actual': -9.716774284505648, 'encoded_features': 8, 'adjusted_r2': 0.7543822341168842}, 'hist_gradient_boosting': {'r2': 0.9429519526167273, 'mae': 817.8195482540325, 'rmse': 1145.1703086171408, 'median_ae': 607.1079577768269, 'bias_pred_minus_actual': 15.505655266108205}}

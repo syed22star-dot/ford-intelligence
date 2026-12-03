@@ -1,0 +1,98 @@
+{
+  "fiesta": {
+    "file": "ford-fiesta.jpg",
+    "wikimedia_title": "File:2018 Ford Fiesta Vignale Front.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2018_Ford_Fiesta_Vignale_Front.jpg",
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "dimensions": "1280x800"
+  },
+  "focus": {
+    "file": "ford-focus.jpg",
+    "wikimedia_title": "File:2018 Ford Focus ST-Line.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2018_Ford_Focus_ST-Line.jpg",
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "dimensions": "1280x800"
+  },
+  "mondeo": {
+    "file": "ford-mondeo.jpg",
+    "wikimedia_title": "File:2018 Ford Mondeo Titanium EcoBoost - 1498cc 1.5 (160PS) Petrol - Grey - 05-2024, Front.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2018_Ford_Mondeo_Titanium_EcoBoost_-_1498cc_1.5_(160PS)_Petrol_-_Grey_-_05-2024,_Front.jpg",
+    "author": "Harvey Bold",
+    "license": "CC BY 4.0",
+    "dimensions": "1280x800"
+  },
+  "puma": {
+    "file": "ford-puma.jpg",
+    "wikimedia_title": "File:2020 Ford Puma Titanium EcoBoost Hybrid 1.0 Front.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2020_Ford_Puma_Titanium_EcoBoost_Hybrid_1.0_Front.jpg",
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "dimensions": "1280x800"
+  },
+  "edge": {
+    "file": "ford-edge.jpg",
+    "wikimedia_title": "File:20 Ford Edge Titanium.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20_Ford_Edge_Titanium.jpg",
+    "author": "HJUdall",
+    "license": "CC0",
+    "dimensions": "1280x800"
+  },
+  "c-max": {
+    "file": "ford-c-max.jpg",
+    "wikimedia_title": "File:FORD C-MAX ENERGI China.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:FORD_C-MAX_ENERGI_China.jpg",
+    "author": "Dinkun Chen",
+    "license": "CC BY-SA 4.0",
+    "dimensions": "1280x800"
+  },
+  "s-max": {
+    "file": "ford-s-max.jpg",
+    "wikimedia_title": "File:FORD S-MAX FIRST GENERATION China (2).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:FORD_S-MAX_FIRST_GENERATION_China_(2).jpg",
+    "author": "Dinkun Chen",
+    "license": "CC BY-SA 4.0",
+    "dimensions": "1280x800"
+  },
+  "ecosport": {
+    "file": "ford-ecosport.jpg",
+    "wikimedia_title": "File:Ford EcoSport Titanium.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ford_EcoSport_Titanium.jpg",
+    "author": "Apurba Biswas",
+    "license": "CC0",
+    "dimensions": "1280x800"
+  },
+  "galaxy": {
+    "file": "ford-galaxy.jpg",
+    "wikimedia_title": "File:Ford Galaxy (1995-2000) Front.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Galaxy_(1995-2000)_Front.jpg",
+    "author": "LanjuM98",
+    "license": "CC BY-SA 4.0",
+    "dimensions": "1280x800"
+  },
+  "ka-plus": {
+    "file": "ford-ka-plus.jpg",
+    "wikimedia_title": "File:Ford Ka 1.5 SE 2018.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Ka_1.5_SE_2018.jpg",
+    "author": "Pdamico2009",
+    "license": "CC BY-SA 4.0",
+    "dimensions": "1280x800"
+  },
+  "kuga": {
+    "file": "ford-kuga.jpg",
+    "wikimedia_title": "File:Ford Kuga in Vaduz front.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Kuga_in_Vaduz_front.jpg",
+    "author": "AuHaidhausen",
+    "license": "CC BY 4.0",
+    "dimensions": "1280x800"
+  },
+  "mustang": {
+    "file": "ford-mustang.jpg",
+    "wikimedia_title": "File:Ford Mustang GT, 20.5.2017 (2).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_GT,_20.5.2017_(2).jpg",
+    "author": "DariuszSankowski",
+    "license": "CC0",
+    "dimensions": "1280x800"
+  }
+}

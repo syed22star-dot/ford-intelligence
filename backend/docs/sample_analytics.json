@@ -1,0 +1,719 @@
+{
+  "summary": {
+    "listings": 17811,
+    "median_price": 11289.0,
+    "mean_price": 12269.880523272135,
+    "median_mileage": 18274.0,
+    "models": 23,
+    "price_p25": 8999.0,
+    "price_p75": 15295.0,
+    "share_of_dataset_pct": 100.0
+  },
+  "by_model": [
+    {
+      "segment": "Fiesta",
+      "listings": 6508,
+      "median_price": 9995.0,
+      "mean_price": 10191.4240934235,
+      "median_mileage": 17851.5,
+      "price_p25": 8295.0,
+      "price_p75": 11690.0,
+      "share_pct": 36.5392173376,
+      "small_sample": false
+    },
+    {
+      "segment": "Focus",
+      "listings": 4556,
+      "median_price": 12725.0,
+      "mean_price": 13177.9023266023,
+      "median_mileage": 17366.5,
+      "price_p25": 10060.0,
+      "price_p75": 16500.0,
+      "share_pct": 25.5796979395,
+      "small_sample": false
+    },
+    {
+      "segment": "Kuga",
+      "listings": 2208,
+      "median_price": 15972.5,
+      "mean_price": 15819.1598731884,
+      "median_mileage": 19164.5,
+      "price_p25": 13500.0,
+      "price_p75": 18000.0,
+      "share_pct": 12.3968334176,
+      "small_sample": false
+    },
+    {
+      "segment": "EcoSport",
+      "listings": 1127,
+      "median_price": 12000.0,
+      "mean_price": 12469.2670807453,
+      "median_mileage": 14000.0,
+      "price_p25": 9725.0,
+      "price_p75": 14999.0,
+      "share_pct": 6.3275503902,
+      "small_sample": false
+    },
+    {
+      "segment": "C-MAX",
+      "listings": 542,
+      "median_price": 10000.0,
+      "mean_price": 9913.5036900369,
+      "median_mileage": 23665.5,
+      "price_p25": 8699.25,
+      "price_p75": 11445.0,
+      "share_pct": 3.0430632755,
+      "small_sample": false
+    },
+    {
+      "segment": "Ka+",
+      "listings": 523,
+      "median_price": 8295.0,
+      "mean_price": 8699.0478011472,
+      "median_mileage": 9778.0,
+      "price_p25": 7590.5,
+      "price_p75": 9637.5,
+      "share_pct": 2.9363876256,
+      "small_sample": false
+    },
+    {
+      "segment": "Mondeo",
+      "listings": 512,
+      "median_price": 11544.5,
+      "mean_price": 12258.947265625,
+      "median_mileage": 37156.5,
+      "price_p25": 8993.75,
+      "price_p75": 14999.0,
+      "share_pct": 2.8746280389,
+      "small_sample": false
+    },
+    {
+      "segment": "B-MAX",
+      "listings": 350,
+      "median_price": 8250.0,
+      "mean_price": 8271.6914285714,
+      "median_mileage": 25000.0,
+      "price_p25": 6952.5,
+      "price_p75": 9500.0,
+      "share_pct": 1.9650777609,
+      "small_sample": false
+    },
+    {
+      "segment": "S-MAX",
+      "listings": 294,
+      "median_price": 17247.0,
+      "mean_price": 17655.4013605442,
+      "median_mileage": 28252.5,
+      "price_p25": 15457.25,
+      "price_p75": 19786.75,
+      "share_pct": 1.6506653192,
+      "small_sample": false
+    },
+    {
+      "segment": "Grand C-MAX",
+      "listings": 247,
+      "median_price": 10798.0,
+      "mean_price": 10881.5748987854,
+      "median_mileage": 25929.0,
+      "price_p25": 9827.0,
+      "price_p75": 11998.0,
+      "share_pct": 1.3867834484,
+      "small_sample": false
+    },
+    {
+      "segment": "Galaxy",
+      "listings": 227,
+      "median_price": 18000.0,
+      "mean_price": 17848.6696035242,
+      "median_mileage": 28613.0,
+      "price_p25": 16709.0,
+      "price_p75": 19995.0,
+      "share_pct": 1.2744932907,
+      "small_sample": false
+    },
+    {
+      "segment": "Edge",
+      "listings": 205,
+      "median_price": 20800.0,
+      "mean_price": 22710.1658536585,
+      "median_mileage": 20746.0,
+      "price_p25": 19495.0,
+      "price_p75": 24000.0,
+      "share_pct": 1.1509741171,
+      "small_sample": false
+    },
+    {
+      "segment": "KA",
+      "listings": 197,
+      "median_price": 4800.0,
+      "mean_price": 5206.8223350254,
+      "median_mileage": 32711.0,
+      "price_p25": 3995.0,
+      "price_p75": 5995.0,
+      "share_pct": 1.106058054,
+      "small_sample": false
+    },
+    {
+      "segment": "Puma",
+      "listings": 79,
+      "median_price": 21495.0,
+      "mean_price": 21427.9113924051,
+      "median_mileage": 1440.0,
+      "price_p25": 20845.0,
+      "price_p75": 22999.5,
+      "share_pct": 0.4435461232,
+      "small_sample": false
+    },
+    {
+      "segment": "Tourneo Custom",
+      "listings": 69,
+      "median_price": 20000.0,
+      "mean_price": 21165.9855072464,
+      "median_mileage": 20874.0,
+      "price_p25": 18798.0,
+      "price_p75": 23995.0,
+      "share_pct": 0.3874010443,
+      "small_sample": false
+    },
+    {
+      "segment": "Mustang",
+      "listings": 57,
+      "median_price": 33979.0,
+      "mean_price": 34631.2631578947,
+      "median_mileage": 5064.0,
+      "price_p25": 28615.0,
+      "price_p75": 39995.0,
+      "share_pct": 0.3200269496,
+      "small_sample": false
+    },
+    {
+      "segment": "Grand Tourneo Connect",
+      "listings": 57,
+      "median_price": 14000.0,
+      "mean_price": 14765.4561403509,
+      "median_mileage": 18209.0,
+      "price_p25": 12500.0,
+      "price_p75": 16930.0,
+      "share_pct": 0.3200269496,
+      "small_sample": false
+    },
+    {
+      "segment": "Tourneo Connect",
+      "listings": 32,
+      "median_price": 12999.0,
+      "mean_price": 13862.40625,
+      "median_mileage": 18883.0,
+      "price_p25": 11223.0,
+      "price_p75": 16248.5,
+      "share_pct": 0.1796642524,
+      "small_sample": false
+    },
+    {
+      "segment": "Fusion",
+      "listings": 16,
+      "median_price": 2443.0,
+      "mean_price": 2555.8125,
+      "median_mileage": 65000.0,
+      "price_p25": 2045.0,
+      "price_p75": 2785.0,
+      "share_pct": 0.0898321262,
+      "small_sample": true
+    },
+    {
+      "segment": "Streetka",
+      "listings": 2,
+      "median_price": 1924.5,
+      "mean_price": 1924.5,
+      "median_mileage": 68527.5,
+      "price_p25": 1887.25,
+      "price_p75": 1961.75,
+      "share_pct": 0.0112290158,
+      "small_sample": true
+    },
+    {
+      "segment": "Escort",
+      "listings": 1,
+      "median_price": 3000.0,
+      "mean_price": 3000.0,
+      "median_mileage": 50000.0,
+      "price_p25": 3000.0,
+      "price_p75": 3000.0,
+      "share_pct": 0.0056145079,
+      "small_sample": true
+    },
+    {
+      "segment": "Ranger",
+      "listings": 1,
+      "median_price": 14495.0,
+      "mean_price": 14495.0,
+      "median_mileage": 88000.0,
+      "price_p25": 14495.0,
+      "price_p75": 14495.0,
+      "share_pct": 0.0056145079,
+      "small_sample": true
+    },
+    {
+      "segment": "Transit Tourneo",
+      "listings": 1,
+      "median_price": 12450.0,
+      "mean_price": 12450.0,
+      "median_mileage": 19496.0,
+      "price_p25": 12450.0,
+      "price_p75": 12450.0,
+      "share_pct": 0.0056145079,
+      "small_sample": true
+    }
+  ],
+  "by_year": [
+    {
+      "segment": 1996,
+      "listings": 1,
+      "median_price": 3000.0,
+      "mean_price": 3000.0,
+      "median_mileage": 50000.0,
+      "price_p25": 3000.0,
+      "price_p75": 3000.0,
+      "share_pct": 0.0056145079,
+      "small_sample": true
+    },
+    {
+      "segment": 1998,
+      "listings": 1,
+      "median_price": 2699.0,
+      "mean_price": 2699.0,
+      "median_mileage": 37000.0,
+      "price_p25": 2699.0,
+      "price_p75": 2699.0,
+      "share_pct": 0.0056145079,
+      "small_sample": true
+    },
+    {
+      "segment": 2000,
+      "listings": 1,
+      "median_price": 1995.0,
+      "mean_price": 1995.0,
+      "median_mileage": 43000.0,
+      "price_p25": 1995.0,
+      "price_p75": 1995.0,
+      "share_pct": 0.0056145079,
+      "small_sample": true
+    },
+    {
+      "segment": 2002,
+      "listings": 3,
+      "median_price": 2195.0,
+      "mean_price": 1928.3333333333,
+      "median_mileage": 108000.0,
+      "price_p25": 1545.0,
+      "price_p75": 2445.0,
+      "share_pct": 0.0168435237,
+      "small_sample": true
+    },
+    {
+      "segment": 2003,
+      "listings": 3,
+      "median_price": 1695.0,
+      "mean_price": 2063.0,
+      "median_mileage": 89630.0,
+      "price_p25": 1095.0,
+      "price_p75": 2847.0,
+      "share_pct": 0.0168435237,
+      "small_sample": true
+    },
+    {
+      "segment": 2004,
+      "listings": 4,
+      "median_price": 1249.5,
+      "mean_price": 1436.0,
+      "median_mileage": 81468.0,
+      "price_p25": 986.75,
+      "price_p75": 1698.75,
+      "share_pct": 0.0224580316,
+      "small_sample": true
+    },
+    {
+      "segment": 2005,
+      "listings": 16,
+      "median_price": 1680.0,
+      "mean_price": 1593.0,
+      "median_mileage": 92873.0,
+      "price_p25": 1170.0,
+      "price_p75": 2023.0,
+      "share_pct": 0.0898321262,
+      "small_sample": true
+    },
+    {
+      "segment": 2006,
+      "listings": 13,
+      "median_price": 2275.0,
+      "mean_price": 2202.6153846154,
+      "median_mileage": 89000.0,
+      "price_p25": 1775.0,
+      "price_p75": 2495.0,
+      "share_pct": 0.0729886025,
+      "small_sample": true
+    },
+    {
+      "segment": 2007,
+      "listings": 32,
+      "median_price": 2495.0,
+      "mean_price": 2603.5625,
+      "median_mileage": 78790.0,
+      "price_p25": 1770.0,
+      "price_p75": 2895.0,
+      "share_pct": 0.1796642524,
+      "small_sample": false
+    },
+    {
+      "segment": 2008,
+      "listings": 56,
+      "median_price": 2499.0,
+      "mean_price": 2613.25,
+      "median_mileage": 79750.0,
+      "price_p25": 1995.0,
+      "price_p75": 3223.0,
+      "share_pct": 0.3144124417,
+      "small_sample": false
+    },
+    {
+      "segment": 2009,
+      "listings": 91,
+      "median_price": 3495.0,
+      "mean_price": 3719.7252747253,
+      "median_mileage": 77466.0,
+      "price_p25": 2844.5,
+      "price_p75": 3995.0,
+      "share_pct": 0.5109202178,
+      "small_sample": false
+    },
+    {
+      "segment": 2010,
+      "listings": 67,
+      "median_price": 3495.0,
+      "mean_price": 4058.2537313433,
+      "median_mileage": 83000.0,
+      "price_p25": 2920.0,
+      "price_p75": 4750.0,
+      "share_pct": 0.3761720285,
+      "small_sample": false
+    },
+    {
+      "segment": 2011,
+      "listings": 94,
+      "median_price": 4982.5,
+      "mean_price": 5022.4787234043,
+      "median_mileage": 68631.0,
+      "price_p25": 4195.0,
+      "price_p75": 5687.25,
+      "share_pct": 0.5277637415,
+      "small_sample": false
+    },
+    {
+      "segment": 2012,
+      "listings": 115,
+      "median_price": 5495.0,
+      "mean_price": 5680.9304347826,
+      "median_mileage": 61350.0,
+      "price_p25": 4575.0,
+      "price_p75": 6495.0,
+      "share_pct": 0.6456684072,
+      "small_sample": false
+    },
+    {
+      "segment": 2013,
+      "listings": 606,
+      "median_price": 6482.5,
+      "mean_price": 6702.8630363036,
+      "median_mileage": 46053.5,
+      "price_p25": 5798.25,
+      "price_p75": 7298.75,
+      "share_pct": 3.4023917804,
+      "small_sample": false
+    },
+    {
+      "segment": 2014,
+      "listings": 799,
+      "median_price": 7290.0,
+      "mean_price": 7536.1451814768,
+      "median_mileage": 39915.0,
+      "price_p25": 6497.5,
+      "price_p75": 8298.5,
+      "share_pct": 4.4859918028,
+      "small_sample": false
+    },
+    {
+      "segment": 2015,
+      "listings": 1355,
+      "median_price": 8298.0,
+      "mean_price": 8788.2280442804,
+      "median_mileage": 35000.0,
+      "price_p25": 7434.0,
+      "price_p75": 9694.0,
+      "share_pct": 7.6076581888,
+      "small_sample": false
+    },
+    {
+      "segment": 2016,
+      "listings": 2314,
+      "median_price": 9795.0,
+      "mean_price": 10664.2700950735,
+      "median_mileage": 26777.5,
+      "price_p25": 8500.0,
+      "price_p75": 11599.75,
+      "share_pct": 12.9919712537,
+      "small_sample": false
+    },
+    {
+      "segment": 2017,
+      "listings": 4854,
+      "median_price": 10990.0,
+      "mean_price": 11965.9847548414,
+      "median_mileage": 20534.5,
+      "price_p25": 9553.25,
+      "price_p75": 13937.5,
+      "share_pct": 27.2528212902,
+      "small_sample": false
+    },
+    {
+      "segment": 2018,
+      "listings": 3982,
+      "median_price": 12467.5,
+      "mean_price": 13148.0406830738,
+      "median_mileage": 13867.5,
+      "price_p25": 10700.0,
+      "price_p75": 14798.75,
+      "share_pct": 22.3569704115,
+      "small_sample": false
+    },
+    {
+      "segment": 2019,
+      "listings": 3152,
+      "median_price": 16600.0,
+      "mean_price": 17176.2084390863,
+      "median_mileage": 6428.0,
+      "price_p25": 14730.0,
+      "price_p75": 18990.0,
+      "share_pct": 17.6969288642,
+      "small_sample": false
+    },
+    {
+      "segment": 2020,
+      "listings": 252,
+      "median_price": 19995.0,
+      "mean_price": 20823.619047619,
+      "median_mileage": 685.5,
+      "price_p25": 17000.0,
+      "price_p75": 21999.25,
+      "share_pct": 1.4148559879,
+      "small_sample": false
+    }
+  ],
+  "by_fuel": [
+    {
+      "segment": "Petrol",
+      "listings": 12080,
+      "median_price": 10799.0,
+      "mean_price": 11602.7819536424,
+      "median_mileage": 15709.0,
+      "price_p25": 8797.75,
+      "price_p75": 13999.0,
+      "share_pct": 67.8232552917,
+      "small_sample": false
+    },
+    {
+      "segment": "Diesel",
+      "listings": 5706,
+      "median_price": 13260.0,
+      "mean_price": 13642.6009463722,
+      "median_mileage": 26000.0,
+      "price_p25": 9795.0,
+      "price_p75": 17000.0,
+      "share_pct": 32.0363820111,
+      "small_sample": false
+    },
+    {
+      "segment": "Hybrid",
+      "listings": 22,
+      "median_price": 23498.5,
+      "mean_price": 22149.0909090909,
+      "median_mileage": 6296.0,
+      "price_p25": 14016.25,
+      "price_p75": 26190.0,
+      "share_pct": 0.1235191735,
+      "small_sample": true
+    },
+    {
+      "segment": "Electric",
+      "listings": 2,
+      "median_price": 15737.5,
+      "mean_price": 15737.5,
+      "median_mileage": 16963.5,
+      "price_p25": 15618.75,
+      "price_p75": 15856.25,
+      "share_pct": 0.0112290158,
+      "small_sample": true
+    },
+    {
+      "segment": "Other",
+      "listings": 1,
+      "median_price": 13800.0,
+      "mean_price": 13800.0,
+      "median_mileage": 19470.0,
+      "price_p25": 13800.0,
+      "price_p75": 13800.0,
+      "share_pct": 0.0056145079,
+      "small_sample": true
+    }
+  ],
+  "by_transmission": [
+    {
+      "segment": "Manual",
+      "listings": 15383,
+      "median_price": 10990.0,
+      "mean_price": 11783.6236104791,
+      "median_mileage": 18608.0,
+      "price_p25": 8890.0,
+      "price_p75": 14533.0,
+      "share_pct": 86.367974847,
+      "small_sample": false
+    },
+    {
+      "segment": "Automatic",
+      "listings": 1353,
+      "median_price": 15695.0,
+      "mean_price": 15710.3008130081,
+      "median_mileage": 13917.0,
+      "price_p25": 11500.0,
+      "price_p75": 18699.0,
+      "share_pct": 7.596429173,
+      "small_sample": false
+    },
+    {
+      "segment": "Semi-Auto",
+      "listings": 1075,
+      "median_price": 13660.0,
+      "mean_price": 14897.9748837209,
+      "median_mileage": 18325.0,
+      "price_p25": 10502.5,
+      "price_p75": 17709.0,
+      "share_pct": 6.03559598,
+      "small_sample": false
+    }
+  ],
+  "by_mileage_band": [
+    {
+      "segment": "10\u201325k",
+      "listings": 7057,
+      "median_price": 11499.0,
+      "mean_price": 12520.8313731047,
+      "median_mileage": 16299.0,
+      "price_p25": 9851.0,
+      "price_p75": 14971.0,
+      "share_pct": 39.6215821683,
+      "small_sample": false
+    },
+    {
+      "segment": "25\u201350k",
+      "listings": 4687,
+      "median_price": 9750.0,
+      "mean_price": 10453.8869212716,
+      "median_mileage": 33000.0,
+      "price_p25": 7991.0,
+      "price_p75": 12000.0,
+      "share_pct": 26.3151984729,
+      "small_sample": false
+    },
+    {
+      "segment": "0\u201310k",
+      "listings": 4440,
+      "median_price": 15410.5,
+      "mean_price": 15703.1076576577,
+      "median_mileage": 5806.0,
+      "price_p25": 12000.0,
+      "price_p75": 18000.0,
+      "share_pct": 24.9284150244,
+      "small_sample": false
+    },
+    {
+      "segment": "50\u201375k",
+      "listings": 1167,
+      "median_price": 7380.0,
+      "mean_price": 7709.8508997429,
+      "median_mileage": 59000.0,
+      "price_p25": 5949.5,
+      "price_p75": 9291.0,
+      "share_pct": 6.5521307057,
+      "small_sample": false
+    },
+    {
+      "segment": "75\u2013100k",
+      "listings": 332,
+      "median_price": 5489.5,
+      "mean_price": 5707.9939759036,
+      "median_mileage": 83980.5,
+      "price_p25": 3485.0,
+      "price_p75": 7499.0,
+      "share_pct": 1.8640166189,
+      "small_sample": false
+    },
+    {
+      "segment": "100k+",
+      "listings": 128,
+      "median_price": 3944.5,
+      "mean_price": 4435.3046875,
+      "median_mileage": 113000.0,
+      "price_p25": 2471.25,
+      "price_p75": 6492.25,
+      "share_pct": 0.7186570097,
+      "small_sample": false
+    }
+  ],
+  "price_histogram": [
+    {
+      "band": "0\u20135k",
+      "count": 486
+    },
+    {
+      "band": "5\u201310k",
+      "count": 6012
+    },
+    {
+      "band": "10\u201315k",
+      "count": 6678
+    },
+    {
+      "band": "15\u201320k",
+      "count": 3749
+    },
+    {
+      "band": "20\u201325k",
+      "count": 635
+    },
+    {
+      "band": "25\u201330k",
+      "count": 163
+    },
+    {
+      "band": "30\u201340k",
+      "count": 74
+    },
+    {
+      "band": "40k+",
+      "count": 14
+    }
+  ],
+  "scatter_sample_size": 1200,
+  "correlations": {
+    "year": 0.6452359811777705,
+    "mileage": -0.530432878556601,
+    "tax": 0.4061115666554135,
+    "mpg": -0.3464010909480573,
+    "engineSize": 0.4114762392833506
+  },
+  "caveats": [
+    "All KPIs reflect the active filters. Shares use the filtered denominator except share_of_dataset_pct.",
+    "Model year differences are cross-sectional, not actual depreciation.",
+    "Scatter uses a deterministic sample; all summary statistics use the full filtered set.",
+    "Segments with fewer than 30 listings are flagged."
+  ]
+}

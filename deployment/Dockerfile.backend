@@ -1,0 +1,20 @@
+FROM python:3.12-slim
+
+WORKDIR /app
+ENV PYTHONUNBUFFERED=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 LOKY_MAX_CPU_COUNT=1
+
+COPY backend/requirements.txt ./backend/requirements.txt
+RUN pip install --no-cache-dir --upgrade pip && pip install --no-cache-dir -r backend/requirements.txt
+
+COPY backend/ford ./backend/ford
+COPY backend/data/demo ./backend/data/demo
+COPY backend/artifacts ./backend/artifacts
+COPY analytics/results ./analytics/results
+COPY assets/registry ./assets/registry
+
+RUN useradd -m appuser
+USER appuser
+WORKDIR /app/backend
+
+EXPOSE 8000
+CMD ["sh", "-c", "uvicorn ford.api:app --host 0.0.0.0 --port ${PORT:-8000} --workers 1 --proxy-headers --forwarded-allow-ips '*'"]

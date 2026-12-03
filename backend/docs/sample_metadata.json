@@ -1,0 +1,130 @@
+{
+  "scope": "Historical Ford asking prices; no listing dates, actual sales, inventory age or revenue. Currency and mileage units require source confirmation.",
+  "filter_options": {
+    "model": [
+      "B-MAX",
+      "C-MAX",
+      "EcoSport",
+      "Edge",
+      "Escort",
+      "Fiesta",
+      "Focus",
+      "Fusion",
+      "Galaxy",
+      "Grand C-MAX",
+      "Grand Tourneo Connect",
+      "KA",
+      "Ka+",
+      "Kuga",
+      "Mondeo",
+      "Mustang",
+      "Puma",
+      "Ranger",
+      "S-MAX",
+      "Streetka",
+      "Tourneo Connect",
+      "Tourneo Custom",
+      "Transit Tourneo"
+    ],
+    "fuelType": [
+      "Diesel",
+      "Electric",
+      "Hybrid",
+      "Other",
+      "Petrol"
+    ],
+    "transmission": [
+      "Automatic",
+      "Manual",
+      "Semi-Auto"
+    ]
+  },
+  "ranges": {
+    "year": {
+      "min": 1996.0,
+      "max": 2020.0
+    },
+    "mileage": {
+      "min": 1.0,
+      "max": 177644.0
+    },
+    "tax": {
+      "min": 0.0,
+      "max": 580.0
+    },
+    "mpg": {
+      "min": 20.8,
+      "max": 201.8
+    },
+    "engineSize": {
+      "min": 0.0,
+      "max": 5.0
+    },
+    "price": {
+      "min": 495.0,
+      "max": 54995.0
+    }
+  },
+  "prediction_options": {
+    "model": [
+      "B-MAX",
+      "C-MAX",
+      "EcoSport",
+      "Edge",
+      "Escort",
+      "Fiesta",
+      "Focus",
+      "Fusion",
+      "Galaxy",
+      "Grand C-MAX",
+      "Grand Tourneo Connect",
+      "KA",
+      "Ka+",
+      "Kuga",
+      "Mondeo",
+      "Mustang",
+      "Puma",
+      "Ranger",
+      "S-MAX",
+      "Streetka",
+      "Tourneo Connect",
+      "Tourneo Custom",
+      "Transit Tourneo"
+    ],
+    "transmission": [
+      "Automatic",
+      "Manual",
+      "Semi-Auto"
+    ],
+    "fuelType": [
+      "Diesel",
+      "Electric",
+      "Hybrid",
+      "Other",
+      "Petrol"
+    ]
+  },
+  "prediction_ranges": {
+    "year": {
+      "min": 1996.0,
+      "max": 2020.0
+    },
+    "mileage": {
+      "min": 1.0,
+      "max": 177644.0
+    },
+    "tax": {
+      "min": 0.0,
+      "max": 580.0
+    },
+    "mpg": {
+      "min": 20.8,
+      "max": 201.8
+    },
+    "engineSize": {
+      "min": 0.0,
+      "max": 5.0
+    }
+  },
+  "small_sample_threshold": 30
+}

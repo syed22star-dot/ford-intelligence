@@ -1,0 +1,53 @@
+{
+  "directory": "frontend\\public\\assets\\vehicles",
+  "count": 1,
+  "models": [
+    {
+      "file": "ford-mondeo.glb",
+      "bytes": 72080,
+      "mesh_count": 10,
+      "vertices": 7089,
+      "polygons": 9932,
+      "estimated_tris": 9932,
+      "bbox_m": {
+        "x": 2.239,
+        "y": 4.952,
+        "z": 1.508
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 18,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-mondeo_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-mondeo_front.png",
+        "rear": "assets/inspection/reconstructed/ford-mondeo_rear.png",
+        "side": "assets/inspection/reconstructed/ford-mondeo_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-mondeo_overhead.png"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1201 @@
+{
+  "directory": "frontend\\public\\assets\\vehicles",
+  "count": 23,
+  "models": [
+    {
+      "file": "ford-b-max.glb",
+      "bytes": 104076,
+      "mesh_count": 10,
+      "vertices": 11916,
+      "polygons": 14392,
+      "estimated_tris": 14392,
+      "bbox_m": {
+        "x": 2.12,
+        "y": 4.275,
+        "z": 1.665
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 20,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-b-max_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-b-max_front.png",
+        "rear": "assets/inspection/reconstructed/ford-b-max_rear.png",
+        "side": "assets/inspection/reconstructed/ford-b-max_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-b-max_overhead.png"
+      }
+    },
+    {
+      "file": "ford-c-max.glb",
+      "bytes": 204380,
+      "mesh_count": 7,
+      "vertices": 24384,
+      "polygons": 28200,
+      "estimated_tris": 28200,
+      "bbox_m": {
+        "x": 2.038,
+        "y": 4.38,
+        "z": 1.606
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 32,
+      "materials": [
+        "CMAX_Alloy_Rim",
+        "CMAX_Barrel_Dark",
+        "CMAX_Brake_Rotor",
+        "CMAX_Hub_Cap",
+        "CMAX_Interior_Charcoal",
+        "Material",
+        "Material.001",
+        "Material.002",
+        "Material.003",
+        "Material.004",
+        "Material.005",
+        "Material.006",
+        "Material.008",
+        "Material.009",
+        "Material.010",
+        "Material.011",
+        "Material.012",
+        "Material.013",
+        "Material.014",
+        "Material.015",
+        "Material.016",
+        "Material.017",
+        "Material.018",
+        "Material.019",
+        "Material.020",
+        "Material.021",
+        "Material.022",
+        "Material.023",
+        "Material.024",
+        "Material.026"
+      ],
+      "paint_tint_candidates": [],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-c-max_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-c-max_front.png",
+        "rear": "assets/inspection/reconstructed/ford-c-max_rear.png",
+        "side": "assets/inspection/reconstructed/ford-c-max_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-c-max_overhead.png"
+      }
+    },
+    {
+      "file": "ford-ecosport.glb",
+      "bytes": 1383692,
+      "mesh_count": 7,
+      "vertices": 204115,
+      "polygons": 214380,
+      "estimated_tris": 214380,
+      "bbox_m": {
+        "x": 1.734,
+        "y": 4.075,
+        "z": 1.607
+      },
+      "ground_offset_z_m": -0.0,
+      "material_count": 11,
+      "materials": [
+        "Car_Paint_Body",
+        "Eco_Badge_Blue",
+        "Eco_Brake_Steel",
+        "Eco_Chrome",
+        "Eco_Glass_Windows",
+        "Eco_Interior_Dark",
+        "Eco_Rim_Alloy",
+        "Eco_Tire_Rubber",
+        "Eco_Trim_Matte",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-ecosport_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-ecosport_front.png",
+        "rear": "assets/inspection/reconstructed/ford-ecosport_rear.png",
+        "side": "assets/inspection/reconstructed/ford-ecosport_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-ecosport_overhead.png"
+      }
+    },
+    {
+      "file": "ford-edge.glb",
+      "bytes": 567112,
+      "mesh_count": 4,
+      "vertices": 37909,
+      "polygons": 63946,
+      "estimated_tris": 63946,
+      "bbox_m": {
+        "x": 2.153,
+        "y": 4.819,
+        "z": 1.753
+      },
+      "ground_offset_z_m": 0.0001,
+      "material_count": 3,
+      "materials": [
+        "Glass_Scan_Glaze",
+        "Material_0",
+        "Matte_Studio_Plate"
+      ],
+      "paint_tint_candidates": [],
+      "texture_count": 1,
+      "textures": [
+        {
+          "name": "Image_0",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        }
+      ],
+      "render_png": "assets/inspection/reconstructed/ford-edge_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-edge_front.png",
+        "rear": "assets/inspection/reconstructed/ford-edge_rear.png",
+        "side": "assets/inspection/reconstructed/ford-edge_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-edge_overhead.png"
+      }
+    },
+    {
+      "file": "ford-escort.glb",
+      "bytes": 100304,
+      "mesh_count": 10,
+      "vertices": 11487,
+      "polygons": 14112,
+      "estimated_tris": 14112,
+      "bbox_m": {
+        "x": 2.062,
+        "y": 4.334,
+        "z": 1.424
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 19,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-escort_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-escort_front.png",
+        "rear": "assets/inspection/reconstructed/ford-escort_rear.png",
+        "side": "assets/inspection/reconstructed/ford-escort_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-escort_overhead.png"
+      }
+    },
+    {
+      "file": "ford-fiesta.glb",
+      "bytes": 104972,
+      "mesh_count": 10,
+      "vertices": 12091,
+      "polygons": 14476,
+      "estimated_tris": 14476,
+      "bbox_m": {
+        "x": 2.106,
+        "y": 4.238,
+        "z": 1.504
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 20,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-fiesta_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-fiesta_front.png",
+        "rear": "assets/inspection/reconstructed/ford-fiesta_rear.png",
+        "side": "assets/inspection/reconstructed/ford-fiesta_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-fiesta_overhead.png"
+      }
+    },
+    {
+      "file": "ford-focus.glb",
+      "bytes": 1482464,
+      "mesh_count": 7,
+      "vertices": 229728,
+      "polygons": 89011,
+      "estimated_tris": 89011,
+      "bbox_m": {
+        "x": 1.981,
+        "y": 4.36,
+        "z": 1.508
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 69,
+      "materials": [
+        "0135_DarkGray_1",
+        "0135_DarkGray_2",
+        "Charcoal",
+        "Color_A06",
+        "Color_C11",
+        "Color_I16",
+        "LightGray",
+        "M_0132_LightGray",
+        "M_0133_Gray",
+        "M_0135_DarkGray",
+        "M_0136_Charcoal",
+        "Material",
+        "Material.001",
+        "Material.002",
+        "Material.003",
+        "Material.004",
+        "Material.005",
+        "Material.006",
+        "Material.007",
+        "Material.008",
+        "Material.009",
+        "Material.010",
+        "Material.011",
+        "Material.012",
+        "Material.013",
+        "Material.014",
+        "Material.015",
+        "Material.016",
+        "Material.017",
+        "black_glass1"
+      ],
+      "paint_tint_candidates": [
+        "body1"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-focus_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-focus_front.png",
+        "rear": "assets/inspection/reconstructed/ford-focus_rear.png",
+        "side": "assets/inspection/reconstructed/ford-focus_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-focus_overhead.png"
+      }
+    },
+    {
+      "file": "ford-fusion.glb",
+      "bytes": 104560,
+      "mesh_count": 10,
+      "vertices": 11961,
+      "polygons": 14356,
+      "estimated_tris": 14356,
+      "bbox_m": {
+        "x": 2.089,
+        "y": 4.216,
+        "z": 1.605
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 20,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-fusion_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-fusion_front.png",
+        "rear": "assets/inspection/reconstructed/ford-fusion_rear.png",
+        "side": "assets/inspection/reconstructed/ford-fusion_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-fusion_overhead.png"
+      }
+    },
+    {
+      "file": "ford-galaxy.glb",
+      "bytes": 319976,
+      "mesh_count": 2,
+      "vertices": 21371,
+      "polygons": 36500,
+      "estimated_tris": 36500,
+      "bbox_m": {
+        "x": 2.012,
+        "y": 4.82,
+        "z": 1.763
+      },
+      "ground_offset_z_m": -0.0,
+      "material_count": 2,
+      "materials": [
+        "Matte_Headliner",
+        "agent_galaxy_scan"
+      ],
+      "paint_tint_candidates": [],
+      "texture_count": 1,
+      "textures": [
+        {
+          "name": "Image_0",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        }
+      ],
+      "render_png": "assets/inspection/reconstructed/ford-galaxy_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-galaxy_front.png",
+        "rear": "assets/inspection/reconstructed/ford-galaxy_rear.png",
+        "side": "assets/inspection/reconstructed/ford-galaxy_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-galaxy_overhead.png"
+      }
+    },
+    {
+      "file": "ford-grand-c-max.glb",
+      "bytes": 216316,
+      "mesh_count": 9,
+      "vertices": 26553,
+      "polygons": 33168,
+      "estimated_tris": 33168,
+      "bbox_m": {
+        "x": 2.038,
+        "y": 4.52,
+        "z": 1.662
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 34,
+      "materials": [
+        "CMAX_Interior_Charcoal",
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Matte_Plastic",
+        "Light_Headlight_LED.001",
+        "Light_Taillight_Brake.001",
+        "Material.001",
+        "Material.002",
+        "Material.003",
+        "Material.004",
+        "Material.005",
+        "Material.006",
+        "Material.008",
+        "Material.009",
+        "Material.011",
+        "Material.012",
+        "Material.013",
+        "Material.014",
+        "Material.015",
+        "Material.016",
+        "Material.017",
+        "Material.018",
+        "Material.019",
+        "Material.020",
+        "Material.022"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-grand-c-max_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-grand-c-max_front.png",
+        "rear": "assets/inspection/reconstructed/ford-grand-c-max_rear.png",
+        "side": "assets/inspection/reconstructed/ford-grand-c-max_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-grand-c-max_overhead.png"
+      }
+    },
+    {
+      "file": "ford-grand-tourneo-connect.glb",
+      "bytes": 106948,
+      "mesh_count": 10,
+      "vertices": 12470,
+      "polygons": 14692,
+      "estimated_tris": 14692,
+      "bbox_m": {
+        "x": 2.204,
+        "y": 5.016,
+        "z": 1.908
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 20,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-grand-tourneo-connect_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-grand-tourneo-connect_front.png",
+        "rear": "assets/inspection/reconstructed/ford-grand-tourneo-connect_rear.png",
+        "side": "assets/inspection/reconstructed/ford-grand-tourneo-connect_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-grand-tourneo-connect_overhead.png"
+      }
+    },
+    {
+      "file": "ford-ka-plus.glb",
+      "bytes": 104352,
+      "mesh_count": 10,
+      "vertices": 11981,
+      "polygons": 14356,
+      "estimated_tris": 14356,
+      "bbox_m": {
+        "x": 2.064,
+        "y": 4.127,
+        "z": 1.552
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 20,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-ka-plus_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-ka-plus_front.png",
+        "rear": "assets/inspection/reconstructed/ford-ka-plus_rear.png",
+        "side": "assets/inspection/reconstructed/ford-ka-plus_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-ka-plus_overhead.png"
+      }
+    },
+    {
+      "file": "ford-ka.glb",
+      "bytes": 103420,
+      "mesh_count": 10,
+      "vertices": 11719,
+      "polygons": 14128,
+      "estimated_tris": 14128,
+      "bbox_m": {
+        "x": 2.027,
+        "y": 3.818,
+        "z": 1.533
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 20,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-ka_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-ka_front.png",
+        "rear": "assets/inspection/reconstructed/ford-ka_rear.png",
+        "side": "assets/inspection/reconstructed/ford-ka_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-ka_overhead.png"
+      }
+    },
+    {
+      "file": "ford-kuga.glb",
+      "bytes": 108584,
+      "mesh_count": 10,
+      "vertices": 12359,
+      "polygons": 14572,
+      "estimated_tris": 14572,
+      "bbox_m": {
+        "x": 2.21,
+        "y": 4.722,
+        "z": 1.749
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 21,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Trim_Silver_Skid",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-kuga_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-kuga_front.png",
+        "rear": "assets/inspection/reconstructed/ford-kuga_rear.png",
+        "side": "assets/inspection/reconstructed/ford-kuga_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-kuga_overhead.png"
+      }
+    },
+    {
+      "file": "ford-mondeo.glb",
+      "bytes": 104400,
+      "mesh_count": 10,
+      "vertices": 12074,
+      "polygons": 14464,
+      "estimated_tris": 14464,
+      "bbox_m": {
+        "x": 2.225,
+        "y": 5.069,
+        "z": 1.51
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 20,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-mondeo_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-mondeo_front.png",
+        "rear": "assets/inspection/reconstructed/ford-mondeo_rear.png",
+        "side": "assets/inspection/reconstructed/ford-mondeo_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-mondeo_overhead.png"
+      }
+    },
+    {
+      "file": "ford-mustang.glb",
+      "bytes": 2948780,
+      "mesh_count": 10,
+      "vertices": 245887,
+      "polygons": 242810,
+      "estimated_tris": 242810,
+      "bbox_m": {
+        "x": 2.272,
+        "y": 4.78,
+        "z": 1.395
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 16,
+      "materials": [
+        "Black",
+        "Black_Matt",
+        "Black_matt",
+        "CarPaint2",
+        "Chrome",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake",
+        "Material.005",
+        "Material.006",
+        "Material.007",
+        "Mustang-logo-A8A16E8B7C-seeklogo.com",
+        "Plastik",
+        "Silver",
+        "Weels",
+        "WindowGlass",
+        "material_15"
+      ],
+      "paint_tint_candidates": [
+        "CarPaint2"
+      ],
+      "texture_count": 9,
+      "textures": [
+        {
+          "name": "Image_0",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        },
+        {
+          "name": "Image_1",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        },
+        {
+          "name": "Image_2",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        },
+        {
+          "name": "Image_3",
+          "size": [
+            256,
+            64
+          ],
+          "channels": 4
+        },
+        {
+          "name": "Image_4",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        },
+        {
+          "name": "Image_5",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        },
+        {
+          "name": "Image_6",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        },
+        {
+          "name": "Image_7",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        },
+        {
+          "name": "Image_8",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        }
+      ],
+      "render_png": "assets/inspection/reconstructed/ford-mustang_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-mustang_front.png",
+        "rear": "assets/inspection/reconstructed/ford-mustang_rear.png",
+        "side": "assets/inspection/reconstructed/ford-mustang_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-mustang_overhead.png"
+      }
+    },
+    {
+      "file": "ford-puma.glb",
+      "bytes": 103388,
+      "mesh_count": 10,
+      "vertices": 11583,
+      "polygons": 14236,
+      "estimated_tris": 14236,
+      "bbox_m": {
+        "x": 2.178,
+        "y": 4.384,
+        "z": 1.565
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 21,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Trim_Silver_Skid",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-puma_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-puma_front.png",
+        "rear": "assets/inspection/reconstructed/ford-puma_rear.png",
+        "side": "assets/inspection/reconstructed/ford-puma_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-puma_overhead.png"
+      }
+    },
+    {
+      "file": "ford-ranger.glb",
+      "bytes": 108164,
+      "mesh_count": 10,
+      "vertices": 12535,
+      "polygons": 14660,
+      "estimated_tris": 14660,
+      "bbox_m": {
+        "x": 2.219,
+        "y": 5.515,
+        "z": 1.875
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 21,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Trim_Silver_Skid",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-ranger_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-ranger_front.png",
+        "rear": "assets/inspection/reconstructed/ford-ranger_rear.png",
+        "side": "assets/inspection/reconstructed/ford-ranger_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-ranger_overhead.png"
+      }
+    },
+    {
+      "file": "ford-s-max.glb",
+      "bytes": 105476,
+      "mesh_count": 10,
+      "vertices": 12219,
+      "polygons": 14668,
+      "estimated_tris": 14668,
+      "bbox_m": {
+        "x": 2.286,
+        "y": 4.994,
+        "z": 1.716
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 20,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-s-max_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-s-max_front.png",
+        "rear": "assets/inspection/reconstructed/ford-s-max_rear.png",
+        "side": "assets/inspection/reconstructed/ford-s-max_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-s-max_overhead.png"
+      }
+    },
+    {
+      "file": "ford-streetka.glb",
+      "bytes": 92912,
+      "mesh_count": 10,
+      "vertices": 10130,
+      "polygons": 13680,
+      "estimated_tris": 13680,
+      "bbox_m": {
+        "x": 2.052,
+        "y": 3.848,
+        "z": 1.357
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 19,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-streetka_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-streetka_front.png",
+        "rear": "assets/inspection/reconstructed/ford-streetka_rear.png",
+        "side": "assets/inspection/reconstructed/ford-streetka_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-streetka_overhead.png"
+      }
+    },
+    {
+      "file": "ford-tourneo-connect.glb",
+      "bytes": 106324,
+      "mesh_count": 10,
+      "vertices": 12338,
+      "polygons": 14596,
+      "estimated_tris": 14596,
+      "bbox_m": {
+        "x": 2.205,
+        "y": 4.616,
+        "z": 1.908
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 20,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-tourneo-connect_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-tourneo-connect_front.png",
+        "rear": "assets/inspection/reconstructed/ford-tourneo-connect_rear.png",
+        "side": "assets/inspection/reconstructed/ford-tourneo-connect_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-tourneo-connect_overhead.png"
+      }
+    },
+    {
+      "file": "ford-tourneo-custom.glb",
+      "bytes": 107688,
+      "mesh_count": 10,
+      "vertices": 12539,
+      "polygons": 14788,
+      "estimated_tris": 14788,
+      "bbox_m": {
+        "x": 2.354,
+        "y": 5.128,
+        "z": 2.03
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 20,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-tourneo-custom_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-tourneo-custom_front.png",
+        "rear": "assets/inspection/reconstructed/ford-tourneo-custom_rear.png",
+        "side": "assets/inspection/reconstructed/ford-tourneo-custom_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-tourneo-custom_overhead.png"
+      }
+    },
+    {
+      "file": "ford-transit-tourneo.glb",
+      "bytes": 104328,
+      "mesh_count": 10,
+      "vertices": 12269,
+      "polygons": 14404,
+      "estimated_tris": 14404,
+      "bbox_m": {
+        "x": 2.426,
+        "y": 5.687,
+        "z": 2.533
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 20,
+      "materials": [
+        "Car_Badge_Blue",
+        "Car_Brake_Caliper",
+        "Car_Brake_Rotor",
+        "Car_Chrome",
+        "Car_Glass_Headlamp_Cover",
+        "Car_Glass_Tinted",
+        "Car_Grille_Mesh",
+        "Car_Interior_Dark",
+        "Car_Interior_Screen",
+        "Car_License_Plate_Front",
+        "Car_License_Plate_Rear",
+        "Car_Paint_Body",
+        "Car_Rim_Alloy",
+        "Car_Tire_Rubber",
+        "Car_Trim_Dark_Barrel",
+        "Car_Trim_Gloss_Black",
+        "Car_Trim_Matte_Plastic",
+        "Car_Underbody_Dark",
+        "Light_Headlight_LED",
+        "Light_Taillight_Brake"
+      ],
+      "paint_tint_candidates": [
+        "Car_Paint_Body"
+      ],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/reconstructed/ford-transit-tourneo_blender.png",
+      "multi_angle_renders": {
+        "front": "assets/inspection/reconstructed/ford-transit-tourneo_front.png",
+        "rear": "assets/inspection/reconstructed/ford-transit-tourneo_rear.png",
+        "side": "assets/inspection/reconstructed/ford-transit-tourneo_side.png",
+        "overhead": "assets/inspection/reconstructed/ford-transit-tourneo_overhead.png"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.tmp_pytest/
+.venv/
+
+# Local runtime & QA artifacts
+.local-pids.json
+logs/
+qa-evidence/
+PRODUCT_ACCEPTANCE_REVIEW/
+*.zip
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+*.tsbuildinfo
+
+# Restricted datasets permanently excluded
+backend/data/raw/*.csv
+backend/data/processed/*.csv
+backend/artifacts/holdout_predictions.csv
+backend/artifacts/ford.sqlite
+!backend/data/raw/.gitkeep

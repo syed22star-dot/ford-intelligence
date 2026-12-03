@@ -1,0 +1,33 @@
+services:
+  - type: web
+    name: ford-intelligence-api
+    runtime: docker
+    dockerfilePath: ./deployment/Dockerfile.backend
+    dockerContext: .
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: "https://ford-intelligence.vercel.app"
+      - key: ALLOWED_ORIGIN_REGEX
+        value: "^https://ford-intelligence(-[a-z0-9-]+)?\\.vercel\\.app$"
+      - key: ENABLE_PUBLIC_RAW_EXPORT
+        value: "false"
+      - key: ENABLE_PUBLIC_API_DOCS
+        value: "false"
+      - key: RATE_LIMIT_PER_MIN
+        value: "60"
+      - key: MAX_REQUEST_BYTES
+        value: "1048576"
+      - key: LOG_LEVEL
+        value: "INFO"
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: MKL_NUM_THREADS
+        value: "1"
+      - key: NUMEXPR_NUM_THREADS
+        value: "1"
+      - key: LOKY_MAX_CPU_COUNT
+        value: "1"

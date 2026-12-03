@@ -1,0 +1,302 @@
+{
+  "directory": "assets\\vehicles",
+  "count": 6,
+  "models": [
+    {
+      "file": "ford-c-max.glb",
+      "bytes": 1094888,
+      "mesh_count": 29,
+      "vertices": 23187,
+      "polygons": 27056,
+      "estimated_tris": 27056,
+      "bbox_m": {
+        "x": 1.363,
+        "y": 2.93,
+        "z": 1.075
+      },
+      "ground_offset_z_m": 0.0011,
+      "material_count": 28,
+      "materials": [
+        "Material",
+        "Material.001",
+        "Material.002",
+        "Material.003",
+        "Material.004",
+        "Material.005",
+        "Material.006",
+        "Material.008",
+        "Material.009",
+        "Material.010",
+        "Material.011",
+        "Material.012",
+        "Material.013",
+        "Material.014",
+        "Material.015",
+        "Material.016",
+        "Material.017",
+        "Material.018",
+        "Material.019",
+        "Material.020",
+        "Material.021",
+        "Material.022",
+        "Material.023",
+        "Material.024",
+        "Material.025",
+        "Material.026",
+        "Material.027",
+        "material"
+      ],
+      "paint_tint_candidates": [],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/raw/ford-c-max_blender.png"
+    },
+    {
+      "file": "ford-ecosport.glb",
+      "bytes": 7110044,
+      "mesh_count": 3,
+      "vertices": 188655,
+      "polygons": 214866,
+      "estimated_tris": 214866,
+      "bbox_m": {
+        "x": 175.0,
+        "y": 74.409,
+        "z": 69.748
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 1,
+      "materials": [
+        "Scene_-_Root"
+      ],
+      "paint_tint_candidates": [],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/raw/ford-ecosport_blender.png"
+    },
+    {
+      "file": "ford-edge.glb",
+      "bytes": 3293268,
+      "mesh_count": 1,
+      "vertices": 50429,
+      "polygons": 85355,
+      "estimated_tris": 85355,
+      "bbox_m": {
+        "x": 2.386,
+        "y": 5.075,
+        "z": 1.773
+      },
+      "ground_offset_z_m": -0.6182,
+      "material_count": 1,
+      "materials": [
+        "Material_0"
+      ],
+      "paint_tint_candidates": [],
+      "texture_count": 1,
+      "textures": [
+        {
+          "name": "Image_0",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        }
+      ],
+      "render_png": "assets/inspection/raw/ford-edge_blender.png"
+    },
+    {
+      "file": "ford-focus.glb",
+      "bytes": 9291092,
+      "mesh_count": 801,
+      "vertices": 229720,
+      "polygons": 89011,
+      "estimated_tris": 89011,
+      "bbox_m": {
+        "x": 5.059,
+        "y": 11.139,
+        "z": 3.851
+      },
+      "ground_offset_z_m": 0.0,
+      "material_count": 69,
+      "materials": [
+        "0135_DarkGray_1",
+        "0135_DarkGray_2",
+        "Charcoal",
+        "Color_A06",
+        "Color_C11",
+        "Color_I16",
+        "LightGray",
+        "M_0132_LightGray",
+        "M_0133_Gray",
+        "M_0135_DarkGray",
+        "M_0136_Charcoal",
+        "Material",
+        "Material.001",
+        "Material.002",
+        "Material.003",
+        "Material.004",
+        "Material.005",
+        "Material.006",
+        "Material.007",
+        "Material.008",
+        "Material.009",
+        "Material.010",
+        "Material.011",
+        "Material.012",
+        "Material.013",
+        "Material.014",
+        "Material.015",
+        "Material.016",
+        "Material.017",
+        "black_glass1"
+      ],
+      "paint_tint_candidates": [],
+      "texture_count": 0,
+      "textures": [],
+      "render_png": "assets/inspection/raw/ford-focus_blender.png"
+    },
+    {
+      "file": "ford-galaxy.glb",
+      "bytes": 1687400,
+      "mesh_count": 1,
+      "vertices": 24243,
+      "polygons": 41305,
+      "estimated_tris": 41305,
+      "bbox_m": {
+        "x": 2.148,
+        "y": 4.824,
+        "z": 1.76
+      },
+      "ground_offset_z_m": -0.0871,
+      "material_count": 1,
+      "materials": [
+        "agent_galaxy_scan"
+      ],
+      "paint_tint_candidates": [],
+      "texture_count": 1,
+      "textures": [
+        {
+          "name": "Image_0",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        }
+      ],
+      "render_png": "assets/inspection/raw/ford-galaxy_blender.png"
+    },
+    {
+      "file": "ford-mustang.glb",
+      "bytes": 20485972,
+      "mesh_count": 54,
+      "vertices": 242594,
+      "polygons": 242810,
+      "estimated_tris": 242810,
+      "bbox_m": {
+        "x": 1.395,
+        "y": 2.935,
+        "z": 0.857
+      },
+      "ground_offset_z_m": 0.0065,
+      "material_count": 16,
+      "materials": [
+        "Black",
+        "Black_Matt",
+        "Black_matt",
+        "CarPaint2",
+        "Chrome",
+        "Material.003",
+        "Material.005",
+        "Material.006",
+        "Material.007",
+        "Mustang-logo-A8A16E8B7C-seeklogo.com",
+        "Plastik",
+        "Silver",
+        "Weels",
+        "WindowGlass",
+        "material",
+        "material_15"
+      ],
+      "paint_tint_candidates": [
+        "CarPaint2"
+      ],
+      "texture_count": 9,
+      "textures": [
+        {
+          "name": "Image_0",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        },
+        {
+          "name": "Image_1",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        },
+        {
+          "name": "Image_2",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        },
+        {
+          "name": "Image_3",
+          "size": [
+            256,
+            64
+          ],
+          "channels": 4
+        },
+        {
+          "name": "Image_4",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        },
+        {
+          "name": "Image_5",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        },
+        {
+          "name": "Image_6",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        },
+        {
+          "name": "Image_7",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        },
+        {
+          "name": "Image_8",
+          "size": [
+            1024,
+            1024
+          ],
+          "channels": 4
+        }
+      ],
+      "render_png": "assets/inspection/raw/ford-mustang_blender.png"
+    }
+  ]
+}

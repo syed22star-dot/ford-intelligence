@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+# Restricted raw/processed datasets stay permanently excluded.
+# Public cloud deployment serves backend/data/demo and permitted aggregate artifacts.
+data/raw/
+data/processed/*.csv
+artifacts/holdout_predictions.csv
+artifacts/ford.sqlite

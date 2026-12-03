@@ -1,0 +1,180 @@
+{
+  "selected_model": "hist_gradient_boosting",
+  "train_rows": 14248,
+  "test_rows": 3563,
+  "seed": 42,
+  "cv_folds": 5,
+  "selection_metric": "mean training-only CV R2",
+  "cv_results": [
+    {
+      "model": "linear_onehot",
+      "cv_r2": 0.8440885554083645,
+      "cv_r2_sd": 0.01014215622488902,
+      "cv_mae": 1366.8151876438824,
+      "cv_rmse": 1861.9108481781193
+    },
+    {
+      "model": "linear_ordinal",
+      "cv_r2": 0.7378347292749396,
+      "cv_r2_sd": 0.006674811330765633,
+      "cv_mae": 1742.6253098978173,
+      "cv_rmse": 2416.240775365905
+    },
+    {
+      "model": "ridge_onehot",
+      "cv_r2": 0.8440120561637217,
+      "cv_r2_sd": 0.009870922111649433,
+      "cv_mae": 1366.8354562119189,
+      "cv_rmse": 1862.4262558047674
+    },
+    {
+      "model": "hist_gradient_boosting",
+      "cv_r2": 0.9342575633018606,
+      "cv_r2_sd": 0.003794461283335177,
+      "cv_mae": 824.5325300791259,
+      "cv_rmse": 1209.5596064876768
+    }
+  ],
+  "holdout": {
+    "linear_onehot": {
+      "r2": 0.8576924949170016,
+      "mae": 1351.2944341503523,
+      "rmse": 1808.6877185110675,
+      "median_ae": 1084.4806978553606,
+      "bias_pred_minus_actual": -20.21052700276579,
+      "encoded_features": 34,
+      "adjusted_r2": 0.856321050707018
+    },
+    "linear_ordinal": {
+      "r2": 0.7549338742423937,
+      "mae": 1740.3257569141856,
+      "rmse": 2373.5114427192916,
+      "median_ae": 1321.5888742960706,
+      "bias_pred_minus_actual": -9.716774284505648,
+      "encoded_features": 8,
+      "adjusted_r2": 0.7543822341168842
+    },
+    "hist_gradient_boosting": {
+      "r2": 0.9429519526167273,
+      "mae": 817.8195482540325,
+      "rmse": 1145.1703086171408,
+      "median_ae": 607.1079577768269,
+      "bias_pred_minus_actual": 15.505655266108205
+    }
+  },
+  "permutation_importance": [
+    {
+      "feature": "year",
+      "mean_r2_drop": 0.4314941214610594,
+      "sd": 0.005745157812702926
+    },
+    {
+      "feature": "engineSize",
+      "mean_r2_drop": 0.3877663876089759,
+      "sd": 0.012726571858385579
+    },
+    {
+      "feature": "mileage",
+      "mean_r2_drop": 0.1329108013625967,
+      "sd": 0.0025261625640408906
+    },
+    {
+      "feature": "model",
+      "mean_r2_drop": 0.12658955282491277,
+      "sd": 0.0026656022662695377
+    },
+    {
+      "feature": "mpg",
+      "mean_r2_drop": 0.0846276286858573,
+      "sd": 0.0020521632796140954
+    },
+    {
+      "feature": "transmission",
+      "mean_r2_drop": 0.0070943091818134185,
+      "sd": 0.00046544454532287797
+    },
+    {
+      "feature": "tax",
+      "mean_r2_drop": 0.003997739678010892,
+      "sd": 0.0002979696756453782
+    },
+    {
+      "feature": "fuelType",
+      "mean_r2_drop": 0.0005728858425492423,
+      "sd": 0.00013368610922290556
+    }
+  ],
+  "approximate_error_band": {
+    "method": "90th percentile absolute training out-of-fold error; heuristic, not calibrated prediction interval",
+    "half_width": 1738.5567202499897,
+    "observed_holdout_coverage": 0.9003648610721302
+  },
+  "training_ranges": {
+    "year": {
+      "min": 1996.0,
+      "max": 2020.0
+    },
+    "mileage": {
+      "min": 1.0,
+      "max": 177644.0
+    },
+    "tax": {
+      "min": 0.0,
+      "max": 580.0
+    },
+    "mpg": {
+      "min": 20.8,
+      "max": 201.8
+    },
+    "engineSize": {
+      "min": 0.0,
+      "max": 5.0
+    }
+  },
+  "model_mapping": {
+    "Fiesta": " Fiesta",
+    "Focus": " Focus",
+    "Kuga": " Kuga",
+    "EcoSport": " EcoSport",
+    "C-MAX": " C-MAX",
+    "Ka+": " Ka+",
+    "Mondeo": " Mondeo",
+    "B-MAX": " B-MAX",
+    "S-MAX": " S-MAX",
+    "Grand C-MAX": " Grand C-MAX",
+    "Galaxy": " Galaxy",
+    "Edge": " Edge",
+    "KA": " KA",
+    "Puma": " Puma",
+    "Tourneo Custom": " Tourneo Custom",
+    "Grand Tourneo Connect": " Grand Tourneo Connect",
+    "Mustang": " Mustang",
+    "Tourneo Connect": " Tourneo Connect",
+    "Fusion": " Fusion",
+    "Streetka": " Streetka",
+    "Ranger": " Ranger",
+    "Transit Tourneo": " Transit Tourneo",
+    "Escort": " Escort"
+  },
+  "training_categories": {
+    "transmission": [
+      "Automatic",
+      "Manual",
+      "Semi-Auto"
+    ],
+    "fuelType": [
+      "Diesel",
+      "Electric",
+      "Hybrid",
+      "Other",
+      "Petrol"
+    ]
+  },
+  "versions": {
+    "python": "3.13.5",
+    "scikit_learn": "1.8.0",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "data_sha256": "373ddb513a9a955ae0d13a9c7e75e18857210fba1481464c73e104d084ea3d82"
+}

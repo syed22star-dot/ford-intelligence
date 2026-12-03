@@ -1,0 +1,5226 @@
+{
+  "combos": [
+    {
+      "model": "B-MAX",
+      "year": 2012,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "B-MAX",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "B-MAX",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "B-MAX",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.6
+    },
+    {
+      "model": "B-MAX",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "B-MAX",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "B-MAX",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "B-MAX",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "B-MAX",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "B-MAX",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.6
+    },
+    {
+      "model": "B-MAX",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "B-MAX",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "B-MAX",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "B-MAX",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "B-MAX",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "B-MAX",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.6
+    },
+    {
+      "model": "B-MAX",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "B-MAX",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "B-MAX",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "B-MAX",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "B-MAX",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "B-MAX",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.6
+    },
+    {
+      "model": "B-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "B-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "B-MAX",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "B-MAX",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "B-MAX",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "B-MAX",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.6
+    },
+    {
+      "model": "B-MAX",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "B-MAX",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "B-MAX",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "B-MAX",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "B-MAX",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.6
+    },
+    {
+      "model": "B-MAX",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "B-MAX",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "B-MAX",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2006,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2007,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "C-MAX",
+      "year": 2008,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2008,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "C-MAX",
+      "year": 2008,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2009,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2009,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2009,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "C-MAX",
+      "year": 2010,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2010,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "C-MAX",
+      "year": 2010,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2011,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2011,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2011,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "C-MAX",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "C-MAX",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "C-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "C-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.5
+    },
+    {
+      "model": "C-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "C-MAX",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "C-MAX",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.5
+    },
+    {
+      "model": "C-MAX",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "C-MAX",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "C-MAX",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "C-MAX",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "C-MAX",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "C-MAX",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.5
+    },
+    {
+      "model": "C-MAX",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "C-MAX",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "C-MAX",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.5
+    },
+    {
+      "model": "EcoSport",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "EcoSport",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "EcoSport",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "EcoSport",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "EcoSport",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "EcoSport",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "EcoSport",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "EcoSport",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "EcoSport",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "EcoSport",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "EcoSport",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "EcoSport",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "EcoSport",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.5
+    },
+    {
+      "model": "EcoSport",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "EcoSport",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "EcoSport",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "EcoSport",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "EcoSport",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "EcoSport",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "EcoSport",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.5
+    },
+    {
+      "model": "EcoSport",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "EcoSport",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 0.0
+    },
+    {
+      "model": "EcoSport",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.0
+    },
+    {
+      "model": "EcoSport",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "EcoSport",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "EcoSport",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.0
+    },
+    {
+      "model": "EcoSport",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "EcoSport",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.0
+    },
+    {
+      "model": "EcoSport",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "EcoSport",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "EcoSport",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.0
+    },
+    {
+      "model": "EcoSport",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Edge",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Edge",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Edge",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Edge",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Edge",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Edge",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Edge",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Edge",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Edge",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Edge",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Edge",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Escort",
+      "year": 1996,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "Fiesta",
+      "year": 1998,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Fiesta",
+      "year": 2000,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.3
+    },
+    {
+      "model": "Fiesta",
+      "year": 2004,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Fiesta",
+      "year": 2004,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fiesta",
+      "year": 2005,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Fiesta",
+      "year": 2006,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fiesta",
+      "year": 2006,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Fiesta",
+      "year": 2007,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Fiesta",
+      "year": 2007,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fiesta",
+      "year": 2008,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fiesta",
+      "year": 2008,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2008,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2008,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Fiesta",
+      "year": 2008,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fiesta",
+      "year": 2008,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2009,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fiesta",
+      "year": 2009,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2009,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fiesta",
+      "year": 2009,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Fiesta",
+      "year": 2009,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fiesta",
+      "year": 2009,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2010,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fiesta",
+      "year": 2010,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2010,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fiesta",
+      "year": 2010,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Fiesta",
+      "year": 2010,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fiesta",
+      "year": 2010,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2011,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fiesta",
+      "year": 2011,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fiesta",
+      "year": 2011,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Fiesta",
+      "year": 2011,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fiesta",
+      "year": 2011,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2012,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fiesta",
+      "year": 2012,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2012,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fiesta",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Fiesta",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fiesta",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Fiesta",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Fiesta",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Fiesta",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Fiesta",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Fiesta",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Fiesta",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Fiesta",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Fiesta",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Fiesta",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.1
+    },
+    {
+      "model": "Fiesta",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Fiesta",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.3
+    },
+    {
+      "model": "Fiesta",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fiesta",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Fiesta",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.1
+    },
+    {
+      "model": "Fiesta",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Fiesta",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Fiesta",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.1
+    },
+    {
+      "model": "Fiesta",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Fiesta",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Fiesta",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.1
+    },
+    {
+      "model": "Fiesta",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Fiesta",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2003,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2003,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2005,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2005,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2005,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2006,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2006,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2007,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2007,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2007,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2007,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2007,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Focus",
+      "year": 2007,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2007,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "Focus",
+      "year": 2007,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.5
+    },
+    {
+      "model": "Focus",
+      "year": 2008,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2008,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "Focus",
+      "year": 2008,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2008,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2008,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2008,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2009,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2009,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "Focus",
+      "year": 2009,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2009,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2009,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2009,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "Focus",
+      "year": 2009,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.5
+    },
+    {
+      "model": "Focus",
+      "year": 2010,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2010,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2010,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2010,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2010,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.5
+    },
+    {
+      "model": "Focus",
+      "year": 2011,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2011,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2011,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2011,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2011,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "Focus",
+      "year": 2011,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.5
+    },
+    {
+      "model": "Focus",
+      "year": 2012,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2012,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Focus",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Focus",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Focus",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Focus",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.3
+    },
+    {
+      "model": "Focus",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Focus",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Focus",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.3
+    },
+    {
+      "model": "Focus",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Focus",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Focus",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.3
+    },
+    {
+      "model": "Focus",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Focus",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.3
+    },
+    {
+      "model": "Focus",
+      "year": 2020,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2020,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Focus",
+      "year": 2020,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Focus",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Focus",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.3
+    },
+    {
+      "model": "Fusion",
+      "year": 2004,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fusion",
+      "year": 2005,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fusion",
+      "year": 2005,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fusion",
+      "year": 2006,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fusion",
+      "year": 2007,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fusion",
+      "year": 2008,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fusion",
+      "year": 2008,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fusion",
+      "year": 2009,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fusion",
+      "year": 2009,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fusion",
+      "year": 2010,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fusion",
+      "year": 2010,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Fusion",
+      "year": 2010,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.4
+    },
+    {
+      "model": "Fusion",
+      "year": 2011,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Galaxy",
+      "year": 2005,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.3
+    },
+    {
+      "model": "Galaxy",
+      "year": 2007,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "Galaxy",
+      "year": 2007,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2008,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "Galaxy",
+      "year": 2009,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "Galaxy",
+      "year": 2009,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2010,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2010,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2012,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Galaxy",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Galaxy",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.2
+    },
+    {
+      "model": "Galaxy",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Galaxy",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Galaxy",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Galaxy",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Galaxy",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Galaxy",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2011,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2011,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2011,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand C-MAX",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Grand Tourneo Connect",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Grand Tourneo Connect",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand Tourneo Connect",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Grand Tourneo Connect",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand Tourneo Connect",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand Tourneo Connect",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand Tourneo Connect",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand Tourneo Connect",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand Tourneo Connect",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand Tourneo Connect",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand Tourneo Connect",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Grand Tourneo Connect",
+      "year": 2020,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "KA",
+      "year": 2006,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.3
+    },
+    {
+      "model": "KA",
+      "year": 2007,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.3
+    },
+    {
+      "model": "KA",
+      "year": 2008,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.3
+    },
+    {
+      "model": "KA",
+      "year": 2009,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "KA",
+      "year": 2010,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "KA",
+      "year": 2010,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "KA",
+      "year": 2011,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "KA",
+      "year": 2012,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "KA",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "KA",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "KA",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "KA",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "KA",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "KA",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "KA",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "KA",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "KA",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "KA",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "KA",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Ka+",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Ka+",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Ka+",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Ka+",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Ka+",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Ka+",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Ka+",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.2
+    },
+    {
+      "model": "Ka+",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2009,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2010,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2010,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Kuga",
+      "year": 2011,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2011,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2012,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Kuga",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Kuga",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Kuga",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Kuga",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2020,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Kuga",
+      "year": 2020,
+      "fuelType": "Hybrid",
+      "transmission": "Automatic",
+      "engineSize": 2.5
+    },
+    {
+      "model": "Kuga",
+      "year": 2020,
+      "fuelType": "Hybrid",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.5
+    },
+    {
+      "model": "Mondeo",
+      "year": 2002,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "Mondeo",
+      "year": 2005,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2005,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "Mondeo",
+      "year": 2007,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2007,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.2
+    },
+    {
+      "model": "Mondeo",
+      "year": 2007,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "Mondeo",
+      "year": 2008,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2008,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.3
+    },
+    {
+      "model": "Mondeo",
+      "year": 2008,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2009,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2009,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "Mondeo",
+      "year": 2009,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.2
+    },
+    {
+      "model": "Mondeo",
+      "year": 2009,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2010,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2010,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "Mondeo",
+      "year": 2010,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2010,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2011,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2011,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.2
+    },
+    {
+      "model": "Mondeo",
+      "year": 2011,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2011,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2012,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2012,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Mondeo",
+      "year": 2012,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2012,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Mondeo",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2013,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Mondeo",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Mondeo",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.2
+    },
+    {
+      "model": "Mondeo",
+      "year": 2014,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Mondeo",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Mondeo",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Mondeo",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2015,
+      "fuelType": "Hybrid",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2015,
+      "fuelType": "Other",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Mondeo",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Mondeo",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Mondeo",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2016,
+      "fuelType": "Electric",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2016,
+      "fuelType": "Hybrid",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Mondeo",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Mondeo",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Mondeo",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2017,
+      "fuelType": "Hybrid",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Mondeo",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 5.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Mondeo",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Mondeo",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Mondeo",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Mondeo",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2019,
+      "fuelType": "Hybrid",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2020,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2020,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mondeo",
+      "year": 2020,
+      "fuelType": "Hybrid",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Mustang",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.3
+    },
+    {
+      "model": "Mustang",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 5.0
+    },
+    {
+      "model": "Mustang",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.3
+    },
+    {
+      "model": "Mustang",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 5.0
+    },
+    {
+      "model": "Mustang",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 5.0
+    },
+    {
+      "model": "Mustang",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 5.0
+    },
+    {
+      "model": "Mustang",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 5.0
+    },
+    {
+      "model": "Mustang",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 5.0
+    },
+    {
+      "model": "Mustang",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.3
+    },
+    {
+      "model": "Mustang",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 5.0
+    },
+    {
+      "model": "Mustang",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.3
+    },
+    {
+      "model": "Mustang",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 5.0
+    },
+    {
+      "model": "Mustang",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.3
+    },
+    {
+      "model": "Mustang",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 5.0
+    },
+    {
+      "model": "Mustang",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.3
+    },
+    {
+      "model": "Mustang",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 5.0
+    },
+    {
+      "model": "Mustang",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 5.0
+    },
+    {
+      "model": "Mustang",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 5.0
+    },
+    {
+      "model": "Mustang",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.3
+    },
+    {
+      "model": "Mustang",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 5.0
+    },
+    {
+      "model": "Mustang",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 2.3
+    },
+    {
+      "model": "Mustang",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 5.0
+    },
+    {
+      "model": "Mustang",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.3
+    },
+    {
+      "model": "Mustang",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Semi-Auto",
+      "engineSize": 5.0
+    },
+    {
+      "model": "Puma",
+      "year": 2002,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Puma",
+      "year": 2002,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.7
+    },
+    {
+      "model": "Puma",
+      "year": 2019,
+      "fuelType": "Hybrid",
+      "transmission": "Manual",
+      "engineSize": 0.0
+    },
+    {
+      "model": "Puma",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Puma",
+      "year": 2020,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Ranger",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 3.2
+    },
+    {
+      "model": "S-MAX",
+      "year": 2006,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "S-MAX",
+      "year": 2006,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2007,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.8
+    },
+    {
+      "model": "S-MAX",
+      "year": 2007,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2008,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2008,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.3
+    },
+    {
+      "model": "S-MAX",
+      "year": 2009,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.2
+    },
+    {
+      "model": "S-MAX",
+      "year": 2010,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2011,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2011,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2012,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2012,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.2
+    },
+    {
+      "model": "S-MAX",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "S-MAX",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2013,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.2
+    },
+    {
+      "model": "S-MAX",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "S-MAX",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "S-MAX",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "S-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2016,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "S-MAX",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "S-MAX",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "S-MAX",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2018,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "S-MAX",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2019,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "S-MAX",
+      "year": 2020,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2020,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "S-MAX",
+      "year": 2020,
+      "fuelType": "Diesel",
+      "transmission": "Semi-Auto",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Streetka",
+      "year": 2005,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Streetka",
+      "year": 2006,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Tourneo Connect",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Tourneo Connect",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Tourneo Connect",
+      "year": 2015,
+      "fuelType": "Petrol",
+      "transmission": "Automatic",
+      "engineSize": 1.6
+    },
+    {
+      "model": "Tourneo Connect",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Tourneo Connect",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Tourneo Connect",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Tourneo Connect",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Tourneo Connect",
+      "year": 2017,
+      "fuelType": "Petrol",
+      "transmission": "Manual",
+      "engineSize": 1.0
+    },
+    {
+      "model": "Tourneo Connect",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Tourneo Connect",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Tourneo Connect",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Tourneo Connect",
+      "year": 2020,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 1.5
+    },
+    {
+      "model": "Tourneo Custom",
+      "year": 2015,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.2
+    },
+    {
+      "model": "Tourneo Custom",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Tourneo Custom",
+      "year": 2016,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.2
+    },
+    {
+      "model": "Tourneo Custom",
+      "year": 2017,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Tourneo Custom",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Tourneo Custom",
+      "year": 2018,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Tourneo Custom",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Automatic",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Tourneo Custom",
+      "year": 2019,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.0
+    },
+    {
+      "model": "Transit Tourneo",
+      "year": 2014,
+      "fuelType": "Diesel",
+      "transmission": "Manual",
+      "engineSize": 2.2
+    }
+  ]
+}

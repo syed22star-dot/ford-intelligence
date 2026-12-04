@@ -73,7 +73,7 @@ export function ShowroomExperienceClient() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const initialModelParam = searchParams.get("model");
-  const { setSelectedModel } = useIntelligence();
+  const { setSelectedModel, lightweightMode, modeResolved } = useIntelligence();
 
   const [catalog, setCatalog] = useState<VehiclesCatalogResponse | null>(null);
   const [loadingCatalog, setLoadingCatalog] = useState(true);
@@ -83,7 +83,7 @@ export function ShowroomExperienceClient() {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [cockpitOpen, setCockpitOpen] = useState(false);
   const [infoOpen, setInfoOpen] = useState(false);
-  const [staticPreviewMode, setStaticPreviewMode] = useState(false);
+  const [staticPreviewMode, setStaticPreviewMode] = useState(true);
   const [highQualityFinish, setHighQualityFinish] = useState(false);
   const [softwareNotice, setSoftwareNotice] = useState(false);
   const [modelReady, setModelReady] = useState(false);
@@ -92,7 +92,12 @@ export function ShowroomExperienceClient() {
 
   const initialAppliedRef = useRef(false);
 
-  // Respect prefers-reduced-motion & pause canvas cleanly if browser tab goes hidden
+  // Respect prefers-reduced-motion, sync Lightweight Mode once resolved, & pause canvas cleanly if browser tab goes hidden
+  useEffect(() => {
+    if (!modeResolved) return;
+    setStaticPreviewMode(lightweightMode);
+  }, [lightweightMode, modeResolved]);
+
   useEffect(() => {
     if (typeof window === "undefined") return;
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -191,8 +196,12 @@ export function ShowroomExperienceClient() {
   }));
   const [switchingVehicle, setSwitchingVehicle] = useState(false);
 
-  // Immediately preload initial target GLB & preload neighboring vehicles once current is ready
+  // Preload/fetch target GLB only when 3D view is active (skipped cleanly in static/lightweight mode)
   useEffect(() => {
+    if (staticPreviewMode) {
+      setSwitchingVehicle(false);
+      return;
+    }
     try {
       useGLTF.preload(glbPath);
     } catch {
@@ -232,7 +241,7 @@ export function ShowroomExperienceClient() {
     return () => {
       cancelled = true;
     };
-  }, [glbPath, fallbackGlbSlug, resolvedModelName, activeAsset?.capabilities, renderedAsset.url, renderedAsset.capabilities]);
+  }, [glbPath, fallbackGlbSlug, resolvedModelName, activeAsset?.capabilities, renderedAsset.url, renderedAsset.capabilities, staticPreviewMode]);
 
   useEffect(() => {
     if (activeVehicle?.model) {
@@ -570,8 +579,14 @@ export function ShowroomExperienceClient() {
             </div>
             <div className="mt-2.5 space-y-1 text-[11px] text-slate-300">
               <p>
-                <strong>Attribution:</strong> {activeAsset?.attribution ?? "Clean-room Blender 5.3 studio model"}
+                <strong>3D Asset License:</strong> {activeAsset?.creator ?? "Clean-Room Studio"} ·{" "}
+                {activeAsset?.license ?? "CC0"} ({activeAsset?.attribution ?? "Clean-room Blender 5.3 studio model"})
               </p>
+              {media.attribution ? (
+                <p>
+                  <strong>Photo License:</strong> {media.attribution} ({media.license ?? "Wikimedia Commons"})
+                </p>
+              ) : null}
               <p>
                 <strong>Audio Engine Family:</strong> {ctrl.audioProfile.representativeEngine} (
                 {ctrl.audioProfile.acousticNote})

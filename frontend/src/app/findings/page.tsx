@@ -65,9 +65,9 @@ export default function FindingsPage() {
   return (
     <div className="space-y-5">
       <SectionHeader
-        eyebrow="Executed Analytical Evidence & Strategic Context"
+        eyebrow="Executed Analytical Evidence & Strategic Context · Source: Aditya Desai (Kaggle)"
         title="Ten Key Research Findings (F01–F10)"
-        description="Structured statistical, benchmarking, and predictive evidence audited against the cleaned dataset and held-out benchmark split."
+        description="Structured statistical, benchmarking, and predictive evidence audited against the cleaned Ford subset of Aditya Desai's '100,000 UK Used Car Data set' (Kaggle; 17,811 clean records) and held-out benchmark split."
         actions={
           <div className="flex flex-wrap items-center gap-2">
             <Badge tone="blue" className="gap-1.5 px-3 py-1.5 text-xs font-bold">
@@ -331,6 +331,10 @@ export default function FindingsPage() {
           ) : null}
         </div>
       )}
+
+      <NoticeBanner tone="amber" title="External Review & Field Validation Status (Pending)">
+        Model benchmarks (`0.9430` holdout R², `817.82` MAE) come from internal held-out testing (`n = 3,563`). Independent field review with 3–5 pricing practitioners and external end-users has not been logged yet (`0 external reviews recorded`); placeholder praise has intentionally not been added.
+      </NoticeBanner>
 
       <AnalyticalBrief
         question="What are the verified core empirical findings (F01–F10) and boundary conditions governing Ford Intelligence valuations?"

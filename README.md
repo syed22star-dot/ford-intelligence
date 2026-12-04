@@ -1,7 +1,8 @@
 # Ford Intelligence — Enterprise Automotive Market Analytics & ML Decision Support
 
 **Author & Data Scientist:** Syed Tahir Ahamed R  
-**Target Zero-Cost Cloud Stack:** GitHub Free Private Repo · Vercel Hobby (`*.vercel.app`) · Render Free Docker (`*.onrender.com`)  
+**Dataset Source:** Aditya Desai — *"100,000 UK Used Car Data set"* (Ford subset, Kaggle; originating from public UK used-car classifieds, `SHA-256: 373ddb513a9a955ae0d13a9c7e75e18857210fba1481464c73e104d084ea3d82`)  
+**Target Zero-Cost Cloud Stack:** GitHub Free Private Repo · Vercel Hobby (`https://ford-intelligence-sigma.vercel.app`) · Render Free Docker (`https://ford-intelligence-api.onrender.com`)  
 **Hosted DB Decision:** None required — `model.joblib` (`367 KB`), permitted k-anonymous cohorts (`n >= 30`), and public-safe synthetic demonstration files load strictly read-only in memory (`166.2–173.1 MiB` single-worker host RSS measured after edits, targeting Render Free `512 MiB` RAM).
 
 > *Public Release Governance & Independence Disclosure: Independent automotive analytics product; not affiliated with or endorsed by Ford Motor Company. Preserved research KPIs reflect documented historical findings (`17,811` cleaned records across `23` Ford models, `0.9430` holdout R², `817.82` MAE). Because upstream classifieds redistribution rights for raw scraped source files could not be legally established from Kaggle's `CC0` tag alone, **zero scraped listing rows or singleton cohorts are hosted in this public deployment repository**. Interactive explorer, residual, and queue pages run on **explicitly labeled Synthetic Demonstration Records** (`1,800` demo profiles + `369` demo holdout samples) alongside genuine trained ML scoring and `101` permitted `n >= 30` aggregate cohorts.*
@@ -36,13 +37,20 @@
 
 ---
 
-## 3. Application Routes (`15` Light-Themed Responsive Modules)
+## 3. Application Routes (`15` Analytics-First Responsive Modules)
 
-- `/` Overview & Mustang GT Opening · `/showroom` & `/showroom/[slug]` & `/showroom/experience` (23 Native GLBs + WebAudio) · `/compare` · `/market` (Synthetic Demo Explorer) · `/statistics` · `/estimator` (Live ML Inference) · `/deal-analyzer` (Strict `n >= 30` Cohorts + Synthetic Demo Queue) · `/lab` (ML Benchmarks + Calibrated Demo Residuals) · `/fleet` (Batch Scorer & PDF) · `/findings` · `/governance` · `/bi-reports` (8 Aggregate Previews).
+- **Analytics, Econometrics & Valuation First:** `/` Executive Analytics Overview & Optional Lazy 3D · `/market` Synthetic Demo Explorer · `/statistics` · `/compare` · `/estimator` Live ML Inference · `/deal-analyzer` Strict `n >= 30` Cohorts + Synthetic Demo Queue · `/lab` ML Benchmarks · `/fleet` Batch Scorer & PDF · `/findings` · `/governance` Source & License Ledger · `/bi-reports` Independent Power BI Previews.
+- **Optional 3D & Media Appendix (Lazy-Loaded + Auto Lightweight Mode on Mobile/Slow Connections):** `/showroom`, `/showroom/[slug]`, and `/showroom/experience` keep heavy `.glb` loading deferred behind a lightweight poster mode until explicitly requested on weak phones or slow networks, with all `12` Wikimedia photos and `23` `.glb` creator credits displayed directly on vehicle cards.
 
 ---
 
-## 4. Architecture & Cloud Deployment Docs
+## 4. External Review & Validation Status
+
+- **Current Status:** `0` external reviews logged. All metrics reflect reproducible 5-fold cross-validation and held-out split (`n = 3,563`) testing on the cleaned snapshot. Feedback quotes are intentionally withheld until 3–5 real pricing peers / users test the live deployment (`1-line reviewer notes to be added post-walkthrough`).
+
+---
+
+## 5. Architecture & Cloud Deployment Docs
 
 - [Technical Architecture (`docs/ARCHITECTURE.md`)](docs/ARCHITECTURE.md)
 - [Cloud Deployment, Auth Steps & Audit Ledger (`docs/DEPLOYMENT.md`)](docs/DEPLOYMENT.md)

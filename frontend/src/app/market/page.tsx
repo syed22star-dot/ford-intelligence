@@ -111,9 +111,9 @@ export default function MarketIntelligencePage() {
   return (
     <div className="space-y-6">
       <SectionHeader
-        eyebrow="Executive Market Intelligence"
+        eyebrow="Executive Market Intelligence · Source: Kaggle '100,000 UK Used Car Data set' (Aditya Desai)"
         title="Portfolio Segmentation & Interactive Market Command Center"
-        description="Filter the synthetic demonstration catalog (1,800 generated profiles sampled from permitted segment distributions; NOT original scraped rows) across 23 models, years, fuels, transmissions, engines, prices, and mileage. Verified historical findings (17,811 rows) remain separate in Findings and Lab."
+        description="Filter the synthetic demonstration catalog (1,800 generated profiles sampled from permitted segment distributions derived from Aditya Desai's '100,000 UK Used Car Data set' on Kaggle; NOT original scraped rows) across 23 models, years, fuels, transmissions, engines, prices, and mileage. Verified historical findings (17,811 rows) remain separate in Findings and Lab."
         actions={
           <div className="flex flex-wrap gap-2">
             <button

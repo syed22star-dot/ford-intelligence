@@ -8,7 +8,6 @@ import {
   Download,
   ExternalLink,
   Layers,
-  Lock,
   Maximize2,
   Minimize2,
   Move,
@@ -442,9 +441,14 @@ export default function BiReportsPage() {
                 <PieChart className="h-3.5 w-3.5" /> Open Published Power BI Report <ExternalLink className="h-3.5 w-3.5" />
               </a>
             ) : (
-              <Badge tone="amber" className="px-3 py-1.5">
-                <Lock className="h-3.5 w-3.5" /> Pending Service Publish
-              </Badge>
+              <a
+                href="https://ford-bi-showcase.vercel.app"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-lg bg-[#087E8B] px-3.5 py-2 text-xs font-semibold text-white hover:bg-[#066772]"
+              >
+                <PieChart className="h-3.5 w-3.5" /> Standalone Showcase (All 10 Redacted + Model/DAX) <ExternalLink className="h-3.5 w-3.5" />
+              </a>
             )}
           </div>
         }
@@ -639,6 +643,10 @@ export default function BiReportsPage() {
           <div className="pointer-events-none sticky bottom-3 right-3 ml-auto mr-3 mb-2 w-fit rounded-full bg-[#071322]/90 px-3 py-1 text-[11px] font-medium text-cyan-200 opacity-90 shadow-lg ring-1 ring-white/15 backdrop-blur">
             Click snapshot to open Full-Screen Zoom &amp; Pan (1:1 {current.nativeWidth}&times;{current.nativeHeight} PNG &middot; {formatBytes(current.fileBytes)})
           </div>
+        </div>
+
+        <div className="mt-3 rounded-lg border border-[#087E8B]/30 bg-[#087E8B]/8 px-4 py-2.5 text-xs font-medium text-[#0B2135] dark:border-[#22B8C9]/35 dark:bg-[#087E8B]/20 dark:text-slate-100">
+          {current.takeaway}
         </div>
 
         <div className="mt-4 grid gap-3 text-xs sm:grid-cols-2">

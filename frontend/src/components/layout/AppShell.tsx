@@ -22,6 +22,7 @@ import {
   ShieldCheck,
   Sun,
   X,
+  Zap,
 } from "lucide-react";
 import { useIntelligence } from "@/context/IntelligenceContext";
 import { ModuleGuideModal } from "@/components/layout/ModuleGuideModal";
@@ -32,24 +33,16 @@ import { cn } from "@/lib/format";
 
 const NAV_GROUPS = [
   {
-    label: "1. Digital Showroom",
+    label: "1. Market & Econometrics",
     items: [
       { href: "/", label: "Executive Overview", icon: Compass },
-      { href: "/showroom", label: "Luxury 3D Showroom", icon: Car },
-      { href: "/showroom/experience", label: "Immersive 3D Theater", icon: Layers },
+      { href: "/market", label: "Market Terminal", icon: BarChart3 },
+      { href: "/statistics", label: "Econometric Analytics", icon: Activity },
       { href: "/compare", label: "Comparison Studio", icon: GitCompare },
     ],
   },
   {
-    label: "2. Market Terminal",
-    items: [
-      { href: "/market", label: "Market Terminal", icon: BarChart3 },
-      { href: "/statistics", label: "Econometric Analytics", icon: Activity },
-      { href: "/governance", label: "Governance & 3D Ledger", icon: ShieldCheck },
-    ],
-  },
-  {
-    label: "3. Valuation Center",
+    label: "2. Valuation & Risk Desk",
     items: [
       { href: "/estimator", label: "Price Estimator", icon: Calculator },
       { href: "/deal-analyzer", label: "Deal & Anomaly Desk", icon: Scale },
@@ -57,16 +50,24 @@ const NAV_GROUPS = [
     ],
   },
   {
-    label: "4. Fleet & Research",
+    label: "3. Research & Governance",
     items: [
       { href: "/fleet", label: "Fleet Pricing Studio", icon: FileSpreadsheet },
       { href: "/findings", label: "Executive Findings", icon: BookOpen },
+      { href: "/governance", label: "Governance & Licenses", icon: ShieldCheck },
     ],
   },
   {
-    label: "5. BI Reports",
+    label: "4. Independent BI",
     items: [
       { href: "/bi-reports", label: "Power BI Reports", icon: PieChart },
+    ],
+  },
+  {
+    label: "5. 3D Appendix (Optional)",
+    items: [
+      { href: "/showroom", label: "3D Model Catalog", icon: Car },
+      { href: "/showroom/experience", label: "Interactive 3D Stage", icon: Layers },
     ],
   },
 ];
@@ -81,6 +82,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     activeFilterCount,
     darkMode,
     toggleDarkMode,
+    lightweightMode,
+    lightweightReason,
+    toggleLightweightMode,
     backendStatus,
     retryBackendWarmup,
   } = useIntelligence();
@@ -235,8 +239,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <span className="text-slate-500 dark:text-slate-400">|</span>
               <span>Aggregate Research + Synthetic Demo</span>
               <span className="hidden text-slate-500 dark:text-slate-400 sm:inline">·</span>
-              <span className="hidden text-slate-700 dark:text-slate-200 sm:inline">
-                23 models · Dataset units
+              <span className="hidden text-slate-700 dark:text-slate-200 xl:inline">
+                Source: Kaggle &ldquo;100,000 UK Used Car Data set&rdquo; (Aditya Desai)
               </span>
             </div>
           </div>
@@ -249,6 +253,25 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <span>Focus: {selectedModel}</span>
               <ChevronRight className="h-3.5 w-3.5 text-[#087E8B]" />
             </Link>
+            <button
+              type="button"
+              onClick={toggleLightweightMode}
+              title={
+                lightweightReason
+                  ? `Lightweight 3D (${lightweightReason}) — click to toggle full 3D assets`
+                  : "Toggle Lightweight Mode (skips heavy GLB downloads on slow/mobile connections)"
+              }
+              aria-pressed={lightweightMode}
+              className={cn(
+                "inline-flex items-center gap-1 rounded-md border px-2.5 py-1 text-xs font-semibold transition",
+                lightweightMode
+                  ? "border-emerald-300 bg-emerald-50 text-emerald-800 hover:bg-emerald-100 dark:border-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-200"
+                  : "border-[#DBE3EC] bg-white text-slate-700 hover:bg-slate-50 dark:border-[#1E3A56] dark:bg-[#132D46] dark:text-slate-200"
+              )}
+            >
+              <Zap className="h-3.5 w-3.5 text-[#087E8B] dark:text-[#4DD4E2]" />
+              <span>{lightweightMode ? "Lite 3D" : "Full 3D"}</span>
+            </button>
             <button
               type="button"
               onClick={() => setGuideOpen(true)}

@@ -13,7 +13,7 @@ import { getVehicleAudioProfile } from "@/lib/vehicleAudioProfiles";
 import type { VehicleCatalogItem, VehiclesCatalogResponse } from "@/lib/types";
 
 export default function ShowroomPage() {
-  const { setSelectedModel, compareModels, toggleCompareModel } = useIntelligence();
+  const { setSelectedModel, compareModels, toggleCompareModel, lightweightMode, toggleLightweightMode } = useIntelligence();
   const [data, setData] = useState<VehiclesCatalogResponse | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -148,6 +148,20 @@ export default function ShowroomPage() {
       {error ? (
         <NoticeBanner tone="red" title="Catalog Unavailable" onRetry={loadCatalog}>
           {error}
+        </NoticeBanner>
+      ) : null}
+
+      {lightweightMode ? (
+        <NoticeBanner tone="info" title="Lightweight Mode Active (Weak-Phone & Slow-Network Safe)">
+          Interactive 3D `.glb` meshes load only on demand when you open a model and click{" "}
+          <strong>Launch Interactive 3D</strong>, keeping showroom browsing fast.{" "}
+          <button
+            type="button"
+            onClick={toggleLightweightMode}
+            className="ml-1 font-bold underline hover:opacity-80"
+          >
+            Switch to Full Auto-3D
+          </button>
         </NoticeBanner>
       ) : null}
 
@@ -328,6 +342,10 @@ export default function ShowroomPage() {
                   <p className="mt-0.5 text-[11px] text-slate-500">
                     {v.year_min}–{v.year_max} · {v.fuel_types.slice(0, 2).join(", ")} · Med MPG{" "}
                     {v.median_mpg.toFixed(1)}
+                  </p>
+                  <p className="mt-1 truncate text-[10px] text-slate-500 dark:text-slate-400" title={`${v.asset?.license ?? "CC0"} · ${v.asset?.creator ?? "Studio"}${media.attribution ? ` | Photo: ${media.attribution} (${media.license})` : ""}`}>
+                    3D: {v.asset?.creator ?? "Clean-Room Studio"} ({v.asset?.license ?? "CC0"})
+                    {media.attribution ? ` · Photo: ${media.attribution} (${media.license ?? "Wikimedia"})` : ""}
                   </p>
 
                   <div className="mt-2.5 grid grid-cols-2 gap-2 rounded-lg bg-[#F8FAFC] p-2 text-[11px] dark:bg-[#0A1B2B]">

@@ -104,6 +104,9 @@ export default function GovernancePage() {
       {/* Provenance & Integrity Disclosure Strip */}
       <NoticeBanner tone="info" title="Source Dataset Provenance & Cryptographic Hash">
         <div className="space-y-1">
+          <p className="font-semibold text-[#0B2135] dark:text-white">
+            Dataset Source: Aditya Desai — &ldquo;100,000 UK Used Car Data set&rdquo; (Ford subset, Kaggle; origin: UK automotive classifieds)
+          </p>
           <p className="break-all font-mono text-[11px] text-[#0B2135] dark:text-slate-100">
             SHA-256: {quality.source_sha256}
           </p>
@@ -283,6 +286,10 @@ export default function GovernancePage() {
       ) : (
         <GovernanceMediaSection registrySummary={catalog.registry_summary} />
       )}
+
+      <NoticeBanner tone="amber" title="External Review Status">
+        This system reflects internal cross-validation and held-out benchmark audits. External review by 3–5 independent pricing professionals and end-users is pending (`0` third-party reviews logged).
+      </NoticeBanner>
 
       <AnalyticalBrief
         question="Can analysts and auditors verify dataset lineage, unit caveats, exclusions, and 3D asset licensing across all 23 vehicles?"

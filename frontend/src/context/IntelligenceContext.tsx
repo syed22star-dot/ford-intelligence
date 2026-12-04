@@ -29,6 +29,10 @@ interface IntelligenceContextValue {
   setEstimatorInput: (input: VehiclePredictionInput) => void;
   darkMode: boolean;
   toggleDarkMode: () => void;
+  lightweightMode: boolean;
+  lightweightReason: string | null;
+  modeResolved: boolean;
+  toggleLightweightMode: () => void;
   backendStatus: "ready" | "waking" | "error";
   retryBackendWarmup: () => void;
 }
@@ -41,6 +45,9 @@ export function IntelligenceProvider({ children }: { children: React.ReactNode }
   const [compareModels, setCompareModels] = useState<string[]>(["Fiesta", "Focus", "Kuga"]);
   const [estimatorInput, setEstimatorInput] = useState<VehiclePredictionInput>(SAMPLE_ESTIMATOR_INPUT);
   const [darkMode, setDarkMode] = useState<boolean>(false);
+  const [lightweightMode, setLightweightMode] = useState<boolean>(false);
+  const [lightweightReason, setLightweightReason] = useState<string | null>(null);
+  const [modeResolved, setModeResolved] = useState<boolean>(false);
   const [backendStatus, setBackendStatus] = useState<"ready" | "waking" | "error">("ready");
   const [warmupNonce, setWarmupNonce] = useState<number>(0);
 
@@ -54,6 +61,34 @@ export function IntelligenceProvider({ children }: { children: React.ReactNode }
       setDarkMode(true);
       document.documentElement.classList.add("dark");
     }
+    const savedLite = window.localStorage.getItem("ford_intel_lightweight_mode");
+    if (savedLite === "light") {
+      setLightweightMode(true);
+      setLightweightReason("User preference (Lite 3D)");
+    } else if (savedLite === "full") {
+      setLightweightMode(false);
+      setLightweightReason(null);
+    } else {
+      const nav = navigator as Navigator & {
+        connection?: { saveData?: boolean; effectiveType?: string };
+      };
+      const conn = nav.connection;
+      const slowConn =
+        Boolean(conn?.saveData) ||
+        /^(slow-2g|2g|3g)$/i.test(conn?.effectiveType ?? "");
+      const narrowMobile = window.innerWidth < 768;
+      if (slowConn || narrowMobile) {
+        setLightweightMode(true);
+        setLightweightReason(
+          conn?.saveData
+            ? "Auto-enabled (Save-Data)"
+            : slowConn
+              ? `Auto-enabled (${conn?.effectiveType ?? "slow"} connection)`
+              : "Auto-enabled (mobile viewport)"
+        );
+      }
+    }
+    setModeResolved(true);
   }, []);
 
   useEffect(() => {
@@ -88,6 +123,15 @@ export function IntelligenceProvider({ children }: { children: React.ReactNode }
       const next = !prev;
       document.documentElement.classList.toggle("dark", next);
       window.localStorage.setItem("ford_intel_theme", next ? "dark" : "light");
+      return next;
+    });
+  }, []);
+
+  const toggleLightweightMode = useCallback(() => {
+    setLightweightMode((prev) => {
+      const next = !prev;
+      window.localStorage.setItem("ford_intel_lightweight_mode", next ? "light" : "full");
+      setLightweightReason(next ? "User preference (Lite 3D)" : null);
       return next;
     });
   }, []);
@@ -136,6 +180,10 @@ export function IntelligenceProvider({ children }: { children: React.ReactNode }
       setEstimatorInput,
       darkMode,
       toggleDarkMode,
+      lightweightMode,
+      lightweightReason,
+      modeResolved,
+      toggleLightweightMode,
       backendStatus,
       retryBackendWarmup,
     }),
@@ -149,6 +197,10 @@ export function IntelligenceProvider({ children }: { children: React.ReactNode }
       estimatorInput,
       darkMode,
       toggleDarkMode,
+      lightweightMode,
+      lightweightReason,
+      modeResolved,
+      toggleLightweightMode,
       backendStatus,
       retryBackendWarmup,
     ]

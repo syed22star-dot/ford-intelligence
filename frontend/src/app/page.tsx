@@ -1,13 +1,13 @@
 "use client";
 
 import React, { useEffect, useMemo, useState } from "react";
-import { preload } from "react-dom";
+import dynamic from "next/dynamic";
 import Link from "next/link";
-import { getVersionedGlbUrl } from "@/lib/vehicleAssetVersions";
 import {
   ArrowRight,
   BarChart3,
   BookOpen,
+  Box,
   Calculator,
   Car,
   CheckCircle2,
@@ -24,14 +24,24 @@ import { useIntelligence } from "@/context/IntelligenceContext";
 import { api } from "@/lib/api";
 import { fmtNum, fmtPct, modelToSlug } from "@/lib/format";
 import { getVehicleMedia } from "@/lib/vehicleMedia";
-import { ShowroomHeroOpening } from "@/components/three/ShowroomHeroOpening";
 import type { EvidenceSummaryResponse, VehiclesCatalogResponse } from "@/lib/types";
+
+const LazyShowroomHeroOpening = dynamic(
+  () => import("@/components/three/ShowroomHeroOpening").then((m) => m.ShowroomHeroOpening),
+  {
+    ssr: false,
+    loading: () => (
+      <div className="flex h-[440px] w-full items-center justify-center rounded-2xl border border-[#1E3A56] bg-[#07111D] text-xs font-semibold text-cyan-200 sm:h-[520px]">
+        Loading interactive 3D showroom engine...
+      </div>
+    ),
+  }
+);
 
 const FEATURED_SHOWCASE = ["Fiesta", "Focus", "Puma", "Kuga", "Mustang", "Edge"];
 
 export default function HomePage() {
-  preload(getVersionedGlbUrl("ford-mustang"), { as: "fetch", crossOrigin: "anonymous" });
-  const { selectedModel, setSelectedModel } = useIntelligence();
+  const { selectedModel, setSelectedModel, lightweightMode, modeResolved, toggleLightweightMode } = useIntelligence();
   const [catalog, setCatalog] = useState<VehiclesCatalogResponse | null>(null);
   const [evidence, setEvidence] = useState<EvidenceSummaryResponse | null>(null);
   const [activeModel, setActiveModel] = useState<string>("Fiesta");
@@ -81,10 +91,7 @@ export default function HomePage() {
         </NoticeBanner>
       ) : null}
 
-      {/* Cinematic Flagship Mustang GT Atelier Entrance */}
-      <ShowroomHeroOpening activePortfolioModel={selectedModel} />
-
-      {/* Executive Analytical Briefing + Featured Dataset Spotlight */}
+      {/* Executive Analytical Briefing + Featured Dataset Spotlight (Analytics First) */}
       <section className="grid gap-6 lg:grid-cols-12 lg:items-stretch">
         <div className="flex flex-col justify-between rounded-2xl border border-[#DBE3EC] bg-gradient-to-br from-[#0B2135] via-[#102E4A] to-[#0D3D56] p-6 text-white shadow-sm lg:col-span-6 lg:p-7">
           <div>
@@ -105,6 +112,11 @@ export default function HomePage() {
               Ford listings. Pair strict 6-feature comparable peer ranges (n &ge; 30 matches) with
               machine-learning price benchmarks, anomaly triage queues, and boardroom PDF dossiers.
             </p>
+            <p className="mt-2.5 text-xs font-medium text-cyan-200">
+              Dataset Source:{" "}
+              <strong>Aditya Desai — &ldquo;100,000 UK Used Car Data set&rdquo; (Ford subset, Kaggle)</strong>{" "}
+              · 17,811 historical UK records locally verified · Synthetic demo explorer on public cloud.
+            </p>
           </div>
 
           <div className="mt-6 space-y-4">
@@ -116,16 +128,16 @@ export default function HomePage() {
                 <Scale className="h-4 w-4" /> Open Deal &amp; Pricing Desk
               </Link>
               <Link
-                href="/showroom"
+                href="/market"
                 className="inline-flex items-center gap-2 rounded-xl bg-white px-4 py-2.5 text-sm font-semibold text-[#0B2135] transition hover:bg-slate-100"
               >
-                <Car className="h-4 w-4" /> Explore Luxury Showroom
+                <BarChart3 className="h-4 w-4" /> Market Terminal
               </Link>
               <Link
-                href="/market"
+                href="/estimator"
                 className="inline-flex items-center gap-2 rounded-xl border border-white/25 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-white/15"
               >
-                <BarChart3 className="h-4 w-4" /> Market Terminal
+                <Calculator className="h-4 w-4" /> Price Estimator
               </Link>
             </div>
             <p className="text-[11px] text-slate-300">
@@ -416,6 +428,59 @@ export default function HomePage() {
 
       {/* Author Attribution & Analyst Insights by Syed Tahir Ahamed R */}
       <AnalystInsightsCard compact />
+
+      {/* Optional Interactive 3D Visualization Appendix (Lazy-Loaded & Lightweight-Mode Aware) */}
+      <section className="space-y-3" aria-label="Optional Interactive 3D Showcase">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 className="text-lg font-bold text-[#0B2135] dark:text-white">
+              Optional 3D Flagship Visualization Appendix
+            </h2>
+            <p className="text-[13px] font-medium text-slate-700 dark:text-slate-200">
+              Visual/media supplement only (non-analytical). Lazy-loaded cleanly and bypassed automatically in Lite 3D mode.
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={toggleLightweightMode}
+            className="inline-flex items-center gap-1.5 rounded-lg border border-[#DBE3EC] bg-white px-3 py-1.5 text-xs font-semibold text-[#0B2135] hover:border-[#087E8B] dark:border-[#1E3A56] dark:bg-[#0F2337] dark:text-white"
+          >
+            <Box className="h-3.5 w-3.5 text-[#087E8B]" />
+            {lightweightMode ? "Load Interactive 3D (1.7 MB GLB)" : "Switch to Lightweight Poster"}
+          </button>
+        </div>
+
+        {lightweightMode || !modeResolved ? (
+          <div className="relative h-[320px] w-full overflow-hidden rounded-2xl border border-[#DBE3EC] bg-[#07111D] shadow-sm sm:h-[400px] dark:border-[#1E3A56]">
+            <img
+              src="/assets/photos/ford-mustang.jpg"
+              alt="Ford Mustang GT Fastback lightweight reference exterior"
+              className="h-full w-full object-cover opacity-85"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#061320]/95 via-[#061320]/45 to-transparent" />
+            <div className="absolute inset-x-0 bottom-0 flex flex-wrap items-end justify-between gap-4 p-5 text-white">
+              <div>
+                <span className="inline-flex items-center rounded-full bg-emerald-500/20 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-200">
+                  Lightweight Mode Active · Heavy GLB &amp; Audio Skipped
+                </span>
+                <h3 className="mt-2 text-xl font-bold">Ford Mustang GT Fastback (Reference Presentation)</h3>
+                <p className="mt-1 text-xs text-slate-300">
+                  Photo: DariuszSankowski (CC0) · 3D Asset: Mustang GT 2018 by Demonic Arts (CC BY 4.0)
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={toggleLightweightMode}
+                className="rounded-xl bg-[#087E8B] px-4 py-2 text-xs font-semibold text-white hover:bg-[#066873]"
+              >
+                Enable Interactive 3D Showcase
+              </button>
+            </div>
+          </div>
+        ) : (
+          <LazyShowroomHeroOpening activePortfolioModel={selectedModel} />
+        )}
+      </section>
 
       <AnalyticalBrief
         question="How should stakeholders use Ford Intelligence across executive overview, showroom inspection, pricing, and governance workflows?"

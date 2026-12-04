@@ -7,6 +7,7 @@ export interface PowerBiSnapshotPage {
   audience: string;
   visuals: string;
   objective: string;
+  takeaway: string;
   downloadFilename: string;
   fullUrl: string;
   thumbUrl: string;
@@ -35,6 +36,7 @@ export const POWERBI_SNAPSHOT_PAGES: PowerBiSnapshotPage[] = [
     "audience": "Executive & Fleet Leadership",
     "visuals": "Headline KPI cards (17,811 listings, 11,289 median), ranked model bar chart, year trend curve, fuel & transmission donuts, top-three share donut, and whole-sample fixed research strips.",
     "objective": "Summarize portfolio concentration (74.5% in Fiesta, Focus, and Kuga) and baseline central pricing across 17,811 cleaned historical UK listings.",
+    "takeaway": "What you learn: Three models (Fiesta, Focus, Kuga) drive 74.5% of volume, so unweighted portfolio averages mislead across model mix.",
     "downloadFilename": "Ford-Intelligence-P02-Executive-Overview.png",
     "fullUrl": "/assets/powerbi/full/02-executive-overview.b04ca77e90.png?v=b04ca77e90",
     "thumbUrl": "/assets/powerbi/thumbs/02-executive-overview.b04ca77e90.webp?v=b04ca77e90",
@@ -59,6 +61,7 @@ export const POWERBI_SNAPSHOT_PAGES: PowerBiSnapshotPage[] = [
     "audience": "Pricing & Merchandising Analysts",
     "visuals": "Median/mean/P25/P75 KPI cards, ranked median price by model, year trajectory, source asking-price bands (10-15k & 5-10k), and per-model P25/Median/P75 matrix with sample-size flags.",
     "objective": "Compare asking-price dispersion across all 23 Ford models using robust quartiles rather than skewed unweighted means.",
+    "takeaway": "What you learn: Right-skewed Mustang/Edge listings inflate averages, making model-specific P25–Median–P75 quartiles essential for pricing targets.",
     "downloadFilename": "Ford-Intelligence-P03-Pricing-Intelligence.png",
     "fullUrl": "/assets/powerbi/full/03-pricing-intelligence.fcf4039f06.png?v=fcf4039f06",
     "thumbUrl": "/assets/powerbi/thumbs/03-pricing-intelligence.fcf4039f06.webp?v=fcf4039f06",
@@ -83,6 +86,7 @@ export const POWERBI_SNAPSHOT_PAGES: PowerBiSnapshotPage[] = [
     "audience": "Valuation Specialists",
     "visuals": "Median mileage (18,274), matched mileage (-5.46%) & adjacent-year (+10.04%) evidence KPIs, year price curve, 30+ sample mileage bands, and adjacent-year matched cohort table.",
     "objective": "Separate cross-sectional year/mileage price patterns (-5.46% per +10k units within spec; +10.04% matched-cohort shift) from causal depreciation claims.",
+    "takeaway": "What you learn: Within identical specifications, +10k mileage corresponds to -5.46% asking price and adjacent model years step +10.04%.",
     "downloadFilename": "Ford-Intelligence-P04-Year-and-Mileage.png",
     "fullUrl": "/assets/powerbi/full/04-year-and-mileage.9f53629fac.png?v=9f53629fac",
     "thumbUrl": "/assets/powerbi/thumbs/04-year-and-mileage.9f53629fac.webp?v=9f53629fac",
@@ -107,6 +111,7 @@ export const POWERBI_SNAPSHOT_PAGES: PowerBiSnapshotPage[] = [
     "audience": "Powertrain & Inventory Teams",
     "visuals": "Powertrain KPI cards (1.2L engine, 58.9 MPG, 145 tax, 51 zero-engine rows), fuel & transmission median price bars, matched mileage-pair summary, and specification-matched cohort table.",
     "objective": "Evaluate powertrain and transmission asking-price stratification while gating sparse Hybrid (22) and Electric (2) slices.",
+    "takeaway": "What you learn: Automatic/Semi-Auto premiums partly mirror model mix, while sparse Hybrid (22) and Electric (2) slices require explicit gating.",
     "downloadFilename": "Ford-Intelligence-P05-Segment-Intelligence.png",
     "fullUrl": "/assets/powerbi/full/05-segment-intelligence.0c168432c2.png?v=0c168432c2",
     "thumbUrl": "/assets/powerbi/thumbs/05-segment-intelligence.0c168432c2.webp?v=0c168432c2",
@@ -131,6 +136,7 @@ export const POWERBI_SNAPSHOT_PAGES: PowerBiSnapshotPage[] = [
     "audience": "Data Science & Model Risk Owners",
     "visuals": "2,078 benchmark-eligible rows, Covered Cohort MAE (856.68) vs ML MAE (763.04) vs Linear MAE (1,197.76), 5-fold Mean CV R² comparison, permutation R² drop, and CV metrics table.",
     "objective": "Contrast 5-fold cross-validation selection criteria (HGBR CV R² 0.9343) against held-out historical test-split accuracy and feature sensitivity.",
+    "takeaway": "What you learn: HistGradientBoosting cuts holdout MAE to 763.04 on covered peers (-36.3% vs linear) driven primarily by model year and engine size.",
     "downloadFilename": "Ford-Intelligence-P07-Model-Validation.png",
     "fullUrl": "/assets/powerbi/full/07-model-validation.7626cb7ed2.png?v=7626cb7ed2",
     "thumbUrl": "/assets/powerbi/thumbs/07-model-validation.7626cb7ed2.webp?v=7626cb7ed2",
@@ -155,6 +161,7 @@ export const POWERBI_SNAPSHOT_PAGES: PowerBiSnapshotPage[] = [
     "audience": "Model Risk Governance",
     "visuals": "3,563 holdout rows, 58.32% benchmark coverage, 1,485 insufficient-comparable rows, classification bar breakdown, per-model MAE chart, and residual/bias/coverage diagnostic matrix.",
     "objective": "Identify sparse-segment evaluation gaps and model MAE/bias escalation boundaries where human specialist review is mandatory.",
+    "takeaway": "What you learn: Strict n >= 30 peer matching covers 58.32% cleanly while routing 41.68% sparse/high-error segments to manual specialist review.",
     "downloadFilename": "Ford-Intelligence-P08-Model-Risk-Diagnostics.png",
     "fullUrl": "/assets/powerbi/full/08-model-risk-diagnostics.b665a92d04.png?v=b665a92d04",
     "thumbUrl": "/assets/powerbi/thumbs/08-model-risk-diagnostics.b665a92d04.webp?v=b665a92d04",
@@ -179,6 +186,7 @@ export const POWERBI_SNAPSHOT_PAGES: PowerBiSnapshotPage[] = [
     "audience": "Audit, Compliance & BI Engineers",
     "visuals": "Raw/clean funnel cards (17,966 -> 17,811, 154 duplicates, 0 missing cells), fuel/transmission/price-band audit distributions, and single-row pipeline governance summary table.",
     "objective": "Verify cleaning lineage (154 exact duplicates + 1 invalid 2060 year removed; 51 zero-engine rows explicitly retained) and unverified-unit disclosures.",
+    "takeaway": "What you learn: Transparent data hygiene drops 154 duplicates and 1 invalid year (2060) while isolating 51 zero-engine rows from strict benchmarks.",
     "downloadFilename": "Ford-Intelligence-P09-Data-Quality-and-Governance.png",
     "fullUrl": "/assets/powerbi/full/09-data-quality-and-governance.11676e1f0b.png?v=11676e1f0b",
     "thumbUrl": "/assets/powerbi/thumbs/09-data-quality-and-governance.11676e1f0b.webp?v=11676e1f0b",
@@ -203,6 +211,7 @@ export const POWERBI_SNAPSHOT_PAGES: PowerBiSnapshotPage[] = [
     "audience": "Corporate Strategy Reviewers",
     "visuals": "Structured newsroom narrative cards (Announcement, Stated Timeline, Activities to Continue, Business Interpretation, Evidence Boundaries, Source Citation; zero numeric joins).",
     "objective": "Present dated corporate restructuring context (9 September 2021) strictly isolated from historical UK listing analytics.",
+    "takeaway": "What you learn: Ford's 9 September 2021 India manufacturing wind-down is strictly preserved as unjoined corporate context.",
     "downloadFilename": "Ford-Intelligence-P10-Ford-India-Strategy-Context.png",
     "fullUrl": "/assets/powerbi/full/10-ford-india-strategy-context.75a5cc3d10.png?v=75a5cc3d10",
     "thumbUrl": "/assets/powerbi/thumbs/10-ford-india-strategy-context.75a5cc3d10.webp?v=75a5cc3d10",

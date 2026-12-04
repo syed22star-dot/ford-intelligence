@@ -8,7 +8,7 @@ export const AUTHOR_PROFILE = {
   creditBadge: "Prepared & Built by Syed Tahir Ahamed R",
   creditWithRole: "Prepared & Built by Syed Tahir Ahamed R · Data Scientist",
   workstreamSummary:
-    "Data Science & Machine Learning pipeline engineering, econometric decomposition, strict 6-key comparable benchmarking, Histogram Gradient Boosting valuation, 10-page Power BI Command Center, and 23-model 3D showcase.",
+    "Econometric pricing decomposition, strict 6-key comparable benchmarking, Histogram Gradient Boosting ML valuation, 10-page Power BI Command Center, and optional 23-model 3D visualization showcase.",
 } as const;
 
 export interface AnalystTakeaway {

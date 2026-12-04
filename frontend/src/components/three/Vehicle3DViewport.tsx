@@ -8,6 +8,7 @@ import { AlertTriangle, Box, Camera, ExternalLink, Eye, Image as ImageIcon, Shie
 import { getVehicleMedia } from "@/lib/vehicleMedia";
 import { getVersionedGlbUrl } from "@/lib/vehicleAssetVersions";
 import { stopAllActiveVehicleAudio } from "@/lib/engineAudio";
+import { useIntelligence } from "@/context/IntelligenceContext";
 import { useShowroomController } from "@/lib/useShowroomController";
 import { VehicleRiggedModel } from "@/components/three/VehicleRiggedModel";
 import { ShowroomEnvironmentStage } from "@/components/three/ShowroomEnvironments";
@@ -81,14 +82,13 @@ export function Vehicle3DViewport({
   compact?: boolean;
   lazyEmbed?: boolean;
 }) {
+  const { lightweightMode, modeResolved } = useIntelligence();
   const media = getVehicleMedia(modelName, asset?.preview_path);
   const fallbackSlug = asset?.slug ?? `ford-${modelName.toLowerCase().replace(/\+/g, "-plus").replace(/[^a-z0-9]+/g, "-")}`;
   const glbPath = getVersionedGlbUrl(fallbackSlug, asset?.asset_path);
   const hasNativeGlb = Boolean(glbPath);
 
-  const [viewMode, setViewMode] = useState<"native3d" | "photo" | "embed">(
-    lazyEmbed ? "photo" : hasNativeGlb ? "native3d" : "photo"
-  );
+  const [viewMode, setViewMode] = useState<"native3d" | "photo" | "embed">("photo");
   const [softwareDetected, setSoftwareDetected] = useState(false);
   const [isInView, setIsInView] = useState(true);
   const [modelReady, setModelReady] = useState(false);
@@ -101,20 +101,22 @@ export function Vehicle3DViewport({
     defaultEnv: "carbon",
   });
 
-  // Reset mode cleanly on vehicle swap & preload target GLB immediately
+  // Reset mode cleanly on vehicle swap, initial mode resolution, or Lightweight Mode toggle
   useEffect(() => {
     setModelReady(false);
-    if (glbPath) {
+    setViewMode(!modeResolved || lightweightMode || lazyEmbed ? "photo" : hasNativeGlb ? "native3d" : "photo");
+  }, [asset?.slug, hasNativeGlb, lazyEmbed, lightweightMode, modeResolved]);
+
+  // Preload target GLB only when native 3D view mode is actively enabled after client resolution
+  useEffect(() => {
+    if (modeResolved && glbPath && viewMode === "native3d") {
       try {
         useGLTF.preload(glbPath);
       } catch {
         // ignore
       }
     }
-    if (!lazyEmbed) {
-      setViewMode(hasNativeGlb ? "native3d" : "photo");
-    }
-  }, [asset?.slug, glbPath, hasNativeGlb, lazyEmbed]);
+  }, [glbPath, modeResolved, viewMode]);
 
   // Throttle WebGL cleanly when scrolled out of viewport
   useEffect(() => {
@@ -151,10 +153,14 @@ export function Vehicle3DViewport({
           <p className="font-semibold">
             {softwareDetected
               ? "Static Reference Mode (Software WebGL Detected)"
-              : `Ford ${modelName} Reference Preview`}
+              : lightweightMode
+                ? `Lightweight Mode · Ford ${modelName} Preview`
+                : `Ford ${modelName} Reference Preview`}
           </p>
           <p className="text-[11px] text-slate-300">
-            {media.attribution ?? "Open real-time 3D inspection whenever ready"}
+            {media.attribution
+              ? `Photo: ${media.attribution} (${media.license ?? "Wikimedia Commons"})`
+              : "On-demand 3D loading saves mobile bandwidth until clicked"}
           </p>
         </div>
         {hasNativeGlb ? (
@@ -409,10 +415,22 @@ export function Vehicle3DViewport({
       ) : null}
 
       {/* Attribution & Limitations Footer */}
-      {asset ? (
-        <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/10 bg-[#050C14] px-3.5 py-2 text-[10px] text-slate-400">
-          <span>{asset.attribution}</span>
-          {asset.known_limitations ? (
+      {asset || media.attribution ? (
+        <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/10 bg-[#050C14] px-3.5 py-2 text-[10px] text-slate-300">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+            {asset ? (
+              <span>
+                <strong>3D Asset:</strong> {asset.creator ?? "Clean-Room Studio"} · {asset.license ?? "CC0"}
+                {asset.attribution ? ` (${asset.attribution})` : ""}
+              </span>
+            ) : null}
+            {media.attribution ? (
+              <span>
+                <strong>Reference Photo:</strong> {media.attribution} ({media.license ?? "Wikimedia Commons"})
+              </span>
+            ) : null}
+          </div>
+          {asset?.known_limitations ? (
             <span className="inline-flex items-center gap-1 text-amber-300/90">
               <AlertTriangle className="h-3 w-3 shrink-0" /> {asset.known_limitations}
             </span>

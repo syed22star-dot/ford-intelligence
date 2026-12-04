@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { ArrowLeft, Calculator, GitCompare, Scale } from "lucide-react";
@@ -9,8 +10,15 @@ import { EMPTY_FILTERS, type ListingRow, type VehicleProfileResponse } from "@/l
 import { fmtNum, fmtPct, slugToModelName } from "@/lib/format";
 import { useIntelligence } from "@/context/IntelligenceContext";
 import { AnalyticalBrief, Badge, Card, KpiCard, NoticeBanner, SectionHeader } from "@/components/ui/Primitives";
-import { Vehicle3DViewport } from "@/components/three/Vehicle3DViewport";
 import { EChart } from "@/components/charts/EChart";
+
+const LazyVehicle3DViewport = dynamic(
+  () => import("@/components/three/Vehicle3DViewport").then((m) => m.Vehicle3DViewport),
+  {
+    ssr: false,
+    loading: () => <Card className="h-[380px] animate-pulse bg-[#07111D] sm:h-[440px]" />,
+  }
+);
 
 export default function VehicleDetailPage() {
   const params = useParams<{ slug: string }>();
@@ -94,7 +102,7 @@ export default function VehicleDetailPage() {
       <SectionHeader
         eyebrow={`Vehicle Intelligence Workspace · Years ${s.year_min}–${s.year_max}`}
         title={`Ford ${profile.model}`}
-        description={`Represents ${fmtPct(s.share_of_dataset_pct, 2)} of the 17,811 cleaned historical listings. Explore the 3D asset, price quartiles, model-year cross-section, powertrain breakdown, and holdout error risk.`}
+        description={`Represents ${fmtPct(s.share_of_dataset_pct, 2)} of the 17,811 cleaned historical records (Kaggle "100,000 UK Used Car Data set", Aditya Desai; synthetic demo rows in public cloud). Explore the optional 3D model, price quartiles, model-year cross-section, powertrain breakdown, and holdout error risk.`}
         actions={
           <div className="flex flex-wrap gap-2">
             <Link
@@ -150,7 +158,7 @@ export default function VehicleDetailPage() {
       {/* 3D Viewport + Core Analytical KPIs */}
       <div className="grid gap-6 lg:grid-cols-12">
         <div className="min-w-0 lg:col-span-7">
-          <Vehicle3DViewport asset={profile.asset} modelName={profile.model} />
+          <LazyVehicle3DViewport asset={profile.asset} modelName={profile.model} />
         </div>
 
         <div className="grid min-w-0 gap-3 sm:grid-cols-2 lg:col-span-5 lg:content-start">

@@ -168,7 +168,7 @@ export function AnalyticalBrief({
   decision,
   limitation,
   nextAction,
-  defaultOpen = true,
+  defaultOpen = false,
 }: {
   question: string;
   evidence: string;
@@ -184,10 +184,10 @@ export function AnalyticalBrief({
     >
       <summary className="flex cursor-pointer list-none items-center justify-between gap-2 px-3.5 py-2.5 font-semibold text-[#0B2135] hover:text-[#087E8B] dark:text-slate-100 dark:hover:text-[#4DD4E2]">
         <span>
-          <strong className="text-[#066873] dark:text-[#4DD4E2]">Analyst Decision Brief:</strong> {question}
+          <strong className="text-[#066873] dark:text-[#4DD4E2]">Decision Context:</strong> {question}
         </span>
-        <span className="shrink-0 text-[11px] font-bold uppercase tracking-wider text-slate-600 dark:text-slate-300">
-          Business Guide
+        <span className="shrink-0 text-[11px] font-semibold text-slate-600 dark:text-slate-300">
+          Expand details
         </span>
       </summary>
       <div className="grid gap-3 border-t border-[#CBD5E1] px-3.5 py-3 text-slate-800 sm:grid-cols-2 dark:border-[#244464] dark:text-slate-100">
@@ -207,6 +207,84 @@ export function AnalyticalBrief({
           <p className="font-bold text-[#255C8A] dark:text-[#60A5FA]">Recommended Next Action</p>
           <p className="mt-0.5 leading-relaxed">{nextAction}</p>
         </div>
+      </div>
+    </details>
+  );
+}
+
+export interface TabOption<T extends string> {
+  id: T;
+  label: string;
+  icon?: React.ComponentType<{ className?: string }>;
+}
+
+export function TabBar<T extends string>({
+  tabs,
+  activeTab,
+  onChange,
+  ariaLabel = "Section tabs",
+}: {
+  tabs: ReadonlyArray<TabOption<T>>;
+  activeTab: T;
+  onChange: (id: T) => void;
+  ariaLabel?: string;
+}) {
+  return (
+    <div
+      role="tablist"
+      aria-label={ariaLabel}
+      className="flex flex-wrap gap-1.5 border-b border-[#DBE3EC] pb-2.5 dark:border-[#1E3A56]"
+    >
+      {tabs.map((tab) => {
+        const Icon = tab.icon;
+        const active = activeTab === tab.id;
+        return (
+          <button
+            key={tab.id}
+            role="tab"
+            type="button"
+            aria-selected={active}
+            onClick={() => onChange(tab.id)}
+            className={cn(
+              "inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-[13px] font-semibold transition-colors",
+              active
+                ? "bg-[#087E8B] text-white shadow-xs"
+                : "border border-[#DBE3EC] bg-white text-slate-700 hover:bg-slate-50 dark:border-[#1E3A56] dark:bg-[#0F2337] dark:text-slate-200 dark:hover:bg-[#132D46]"
+            )}
+          >
+            {Icon ? <Icon className="h-3.5 w-3.5 shrink-0" /> : null}
+            <span>{tab.label}</span>
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
+export function ExpandablePanel({
+  title,
+  summaryHint = "Show methodology & details",
+  defaultOpen = false,
+  children,
+}: {
+  title: string;
+  summaryHint?: string;
+  defaultOpen?: boolean;
+  children: React.ReactNode;
+}) {
+  return (
+    <details
+      open={defaultOpen}
+      className="rounded-xl border border-[#DBE3EC] bg-white dark:border-[#1E3A56] dark:bg-[#0D2236]"
+    >
+      <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 text-[13.5px] font-semibold text-[#0B2135] hover:text-[#087E8B] dark:text-white dark:hover:text-[#4DD4E2]">
+        <span>{title}</span>
+        <span className="shrink-0 text-xs font-medium text-slate-500 dark:text-slate-300">
+          {summaryHint}
+        </span>
+      </summary>
+      <div className="border-t border-[#DBE3EC] px-4 py-3.5 text-[13.5px] leading-relaxed text-slate-700 dark:border-[#1E3A56] dark:text-slate-200">
+        {children}
       </div>
     </details>
   );

@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { ArrowDownUp, BarChart3, Layers, LineChart, Sparkles, Table as TableIcon } from "lucide-react";
 import { EChart } from "@/components/charts/EChart";
-import { AnalyticalBrief, Badge, Card } from "@/components/ui/Primitives";
+import { AnalyticalBrief, Badge, Card, NoticeBanner } from "@/components/ui/Primitives";
 import { fmtNum, fmtPct, modelToSlug } from "@/lib/format";
 import type { AnalyticsResponse, DeepAnalyticsResponse, Filters, ListingRow, MetadataResponse } from "@/lib/types";
 
@@ -22,7 +22,6 @@ interface MarketResearchTabsProps {
   totalPages: number;
   toggleMulti: (key: "models" | "fuel_types" | "transmissions", value: string) => void;
   updateFilters: (fn: (prev: Filters) => Filters) => void;
-  controlledTab?: "overview" | "drivers" | "segments";
 }
 
 export function MarketResearchTabs({
@@ -39,65 +38,65 @@ export function MarketResearchTabs({
   totalPages,
   toggleMulti,
   updateFilters,
-  controlledTab,
 }: MarketResearchTabsProps) {
-  const [internalTab, setInternalTab] = useState<"overview" | "drivers" | "powertrain" | "ledger">("overview");
-  const activeTab = controlledTab ?? internalTab;
+  const [activeTab, setActiveTab] = useState<"overview" | "drivers" | "powertrain" | "ledger">("overview");
   const s = analytics.summary;
   const topSegment = analytics.by_model[0];
 
   const dynamicTakeaway =
     s.listings < 30
-      ? `Sparse slice: ${fmtNum(s.listings)} listings match active filters (below 30-row peer floor). Medians (${fmtNum(s.median_price)}) are descriptive only.`
-      : `${topSegment ? `${topSegment.segment} leads this cohort (${fmtPct(topSegment.share_pct, 1)} of ${fmtNum(s.listings)} listings, median ${fmtNum(topSegment.median_price)}).` : ""} Interquartile range: ${fmtNum(s.price_p25)}–${fmtNum(s.price_p75)} at median mileage ${fmtNum(s.median_mileage)}.`;
+      ? `Sparse slice alert: Only ${fmtNum(s.listings)} listings match active filters (below the 30-record cohort floor). Treat medians (${fmtNum(s.median_price)}) and quartiles strictly as illustrative descriptive observations.`
+      : `${topSegment ? `${topSegment.segment} leads this filtered cohort (${fmtPct(topSegment.share_pct, 1)} of ${fmtNum(s.listings)} listings, median asking ${fmtNum(topSegment.median_price)}).` : ""} Interquartile asking spread spans ${fmtNum(s.price_p25)}–${fmtNum(s.price_p75)} at median mileage ${fmtNum(s.median_mileage)}${analytics.correlations.mileage !== null && analytics.correlations.mileage !== undefined ? ` (observational mileage Pearson r = ${analytics.correlations.mileage.toFixed(2)}).` : "."}`;
 
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-[#DBE3EC] bg-white px-4 py-2.5 text-xs text-slate-700 dark:border-[#1E3A56] dark:bg-[#0D2236] dark:text-slate-200">
-        <span className="flex items-center gap-2">
-          <Sparkles className="h-3.5 w-3.5 shrink-0 text-[#087E8B]" />
-          <span>{dynamicTakeaway}</span>
-        </span>
-        {topSegment ? (
-          <Link
-            href={`/price-intelligence?tab=deal-analyzer&model=${encodeURIComponent(String(topSegment.segment))}`}
-            className="shrink-0 font-semibold text-[#066873] hover:underline dark:text-[#4DD4E2]"
-          >
-            Benchmark {String(topSegment.segment)} &rarr;
-          </Link>
-        ) : null}
-      </div>
-
-      {!controlledTab ? (
-        <div className="flex flex-wrap gap-2 border-b border-[#DBE3EC] pb-2 dark:border-[#1E3A56]">
-          {(
-            [
-              { id: "overview", label: "Overview & Portfolio Share", icon: BarChart3 },
-              { id: "drivers", label: "Price Curves & Mileage Scatter", icon: LineChart },
-              { id: "powertrain", label: "Powertrain, MPG & Dispersion", icon: Layers },
-              { id: "ledger", label: `Benchmark Matrix & Listings (${fmtNum(listings.total)})`, icon: TableIcon },
-            ] as const
-          ).map((tab) => {
-            const Icon = tab.icon;
-            const active = internalTab === tab.id;
-            return (
-              <button
-                key={tab.id}
-                type="button"
-                onClick={() => setInternalTab(tab.id)}
-                className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold transition ${
-                  active
-                    ? "bg-[#087E8B] text-white shadow-sm"
-                    : "border border-[#DBE3EC] bg-white text-slate-600 hover:bg-slate-50 dark:border-[#1E3A56] dark:bg-[#0F2337] dark:text-slate-300"
-                }`}
-              >
-                <Icon className="h-3.5 w-3.5" />
-                {tab.label}
-              </button>
-            );
-          })}
+      {/* Dynamic Live Filtered Decision Narrative */}
+      <NoticeBanner tone={s.listings < 30 ? "amber" : "info"} title="Dynamic Slice Narrative (Live Cross-Filter Summary)">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <span className="flex items-start gap-2">
+            <Sparkles className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#087E8B]" />
+            <span>{dynamicTakeaway}</span>
+          </span>
+          {topSegment ? (
+            <Link
+              href={`/deal-analyzer?model=${encodeURIComponent(String(topSegment.segment))}`}
+              className="shrink-0 font-semibold text-[#087E8B] hover:underline"
+            >
+              Benchmark {String(topSegment.segment)} &rarr;
+            </Link>
+          ) : null}
         </div>
-      ) : null}
+      </NoticeBanner>
+
+      {/* Focused Research Navigation Tabs */}
+      <div className="flex flex-wrap gap-2 border-b border-[#DBE3EC] pb-2 dark:border-[#1E3A56]">
+        {(
+          [
+            { id: "overview", label: "Overview & Portfolio Share", icon: BarChart3 },
+            { id: "drivers", label: "Price Curves & Mileage Scatter", icon: LineChart },
+            { id: "powertrain", label: "Powertrain, MPG & Dispersion", icon: Layers },
+            { id: "ledger", label: `Benchmark Matrix & Listings (${fmtNum(listings.total)})`, icon: TableIcon },
+          ] as const
+        ).map((tab) => {
+          const Icon = tab.icon;
+          const active = activeTab === tab.id;
+          return (
+            <button
+              key={tab.id}
+              type="button"
+              onClick={() => setActiveTab(tab.id)}
+              className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold transition ${
+                active
+                  ? "bg-[#087E8B] text-white shadow-sm"
+                  : "border border-[#DBE3EC] bg-white text-slate-600 hover:bg-slate-50 dark:border-[#1E3A56] dark:bg-[#0F2337] dark:text-slate-300"
+              }`}
+            >
+              <Icon className="h-3.5 w-3.5" />
+              {tab.label}
+            </button>
+          );
+        })}
+      </div>
 
       {activeTab === "overview" ? (
         <div className="space-y-5">
@@ -342,7 +341,7 @@ export function MarketResearchTabs({
         </div>
       ) : null}
 
-      {(activeTab === "powertrain" || activeTab === "segments") ? (
+      {activeTab === "powertrain" ? (
         <div className="grid gap-5 lg:grid-cols-3">
           <Card className="p-4">
             <h3 className="text-sm font-semibold text-[#0B2135] dark:text-white">
@@ -424,7 +423,7 @@ export function MarketResearchTabs({
         </div>
       ) : null}
 
-      {(activeTab === "ledger" || activeTab === "segments") ? (
+      {activeTab === "ledger" ? (
         <div className="space-y-5">
           <Card className="overflow-hidden">
             <div className="flex items-center justify-between border-b border-[#DBE3EC] px-4 py-3 dark:border-[#1E3A56]">

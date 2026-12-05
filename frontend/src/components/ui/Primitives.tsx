@@ -277,9 +277,9 @@ export function ExpandablePanel({
       open={defaultOpen}
       className="rounded-xl border border-[#DBE3EC] bg-white dark:border-[#1E3A56] dark:bg-[#0D2236]"
     >
-      <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 text-[13.5px] font-semibold text-[#0B2135] hover:text-[#087E8B] dark:text-white dark:hover:text-[#4DD4E2]">
-        <span>{title}</span>
-        <span className="shrink-0 text-xs font-medium text-slate-500 dark:text-slate-300">
+      <summary className="flex cursor-pointer list-none flex-wrap items-center justify-between gap-2 px-4 py-3 text-[13.5px] font-semibold text-[#0B2135] hover:text-[#087E8B] dark:text-white dark:hover:text-[#4DD4E2]">
+        <span className="min-w-0">{title}</span>
+        <span className="text-xs font-medium text-slate-500 dark:text-slate-300">
           {summaryHint}
         </span>
       </summary>
